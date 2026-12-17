@@ -75,3 +75,12 @@ This is the working bug/feature checklist for the active phase. Every item below
 ## Phase 1 exit criteria
 
 All supported residential geometry calculates correctly; exclusions and partial footprints use true intersections; roll recommendations obey physical width/length/cut constraints and can be explained; Designer full-screen/touch/object editing works; undo/redo and persistence are verified; critical regression tests pass; source and documentation are synchronized to GitHub. Only then create the residential baseline release and start commercial/miniature-golf development.
+
+## Earlier-window regression/acceptance coverage
+
+- [ ] Natural-language editing previews proposed changes, requires approval, supports undo, and synchronizes drawing, measurements, and roll optimization.
+- [ ] Furniture/plants can be dragged, resized, and rotated independently; overlap conflicts are checked; visual-only objects do not alter turf quantities unless explicitly classified as exclusions.
+- [ ] Multiple installation areas, named presets, exclusions, per-area/combined sqft, and cross-area optimization avoid double-counting.
+- [ ] Production form groups and numbers rolls by turf name/type and shows quantity, 14.5-ft usable width, ordered length, area, and entered price; unnamed groups use the approved fallback labels.
+- [ ] Missing-price text is exactly “N/A — Pricing not entered”; partial totals include only known-priced items.
+- [ ] Putting Green + Fringe toggle reclassifies without geometry changes or double-counting and refreshes all dependent calculations and production outputs.
