@@ -31,3 +31,12 @@
 - Measurement annotations do not affect turf calculations; functional setbacks do.
 - App is not a purchasing/checkout system.
 - Finalize and release residential baseline before commercial and miniature-golf development.
+
+
+## 2026-12-17 — Reconciled recent design/build-session additions
+
+- Added the December 15–16 toolbar, 2D roll-layout, remnant-inventory, shape-refinement, theme, and per-section roll-direction decisions to the product requirements and implementation-gap register.
+- Recorded that a prior session reported toolbar and 2D shelf-packing implementation work, but its typecheck/verification was inconclusive; current Floot source and behavior must be checked before marking complete.
+- Added Phase 1 verification items for preview-first rounded/squared turf and exclusion-polygon refinement with adjustable strength, area protection, and undo/revert.
+- Reaffirmed dark/light theme support and independently adjustable per-section/custom-angle roll direction, including recalculation and persistence requirements.
+- These documentation updates preserve the work scope; they do not claim the features are present or tested in the current Floot build.
