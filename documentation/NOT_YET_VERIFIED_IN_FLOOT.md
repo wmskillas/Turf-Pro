@@ -108,3 +108,14 @@ See also:
 - [Phased roadmap](../roadmap/ROADMAP.md)
 - [Phase 1 backlog](../roadmap/PHASE_1_BACKLOG.md)
 - [Development workflow](DEVELOPMENT_WORKFLOW.md)
+
+## Additional earlier-window requirements to reconcile against Floot
+
+The following requirements were recovered from earlier TurfPlan Pro design conversations and must be checked against the current Floot implementation. Their presence in this register does not establish that they are implemented:
+
+- [ ] Natural-language plan editing: conversational change request, preview of proposed geometry and affected measurements/calculations, explicit approval, undo, and synchronized update of drawing/measurements/roll optimization.
+- [ ] Furniture and plant objects: drag, resize, rotate independently; overlap checking; visual-only by default unless explicitly marked as turf exclusions.
+- [ ] Multi-area setup: exact named presets, multiple areas, exclusions, per-area and combined square footage, cross-area roll optimization, and no double-counting.
+- [ ] Production Recommendation Form: group by turf name/type, number each roll, show quantity, 14.5-ft usable width, length, area, and entered price; default unnamed groups to “Putting Green Turf” or “Yard Turf.”
+- [ ] Exact missing-price treatment: “N/A — Pricing not entered”; show only known-priced subtotals/partial totals and never treat missing price as zero/free.
+- [ ] Putting Green + Fringe checkbox reclassifies without changing/deleting geometry; selected/unselected states move area between special-install and Yard Turf classification without double-counting and trigger recalculation of quantities, pricing, totals, roll recommendations, and production PDF.
