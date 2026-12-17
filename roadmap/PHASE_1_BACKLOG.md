@@ -1,0 +1,71 @@
+# Phase 1 — Residential Stabilization Backlog
+
+This is the working bug/feature checklist for the active phase. Every item below is pending verification unless explicitly noted in the December 17 pre-build check.
+
+## P0 — Critical correctness and editor defects
+
+- [ ] Reproduce and fix custom turf area calculation defect: circles and semicircles must count toward installed sqft and roll calculations.
+- [ ] Fix nonfunctional full-screen control: true expanded editing mode; controls remain usable; clear exit; preserve drawing state, zoom, and selection.
+- [ ] Validate project save/open/autosave and restoration after recent zoom persistence changes.
+- [ ] Validate geometry-based production layout; current obstacle/run logic is an intermediate approach, not production-exact.
+
+## Geometry and turf calculations
+
+- [ ] Verify rectangles, freeform/polygon, circles, semicircles, multiple installation areas, and combined layouts.
+- [ ] Verify object/exclusion intersections and partial physical footprints outside installation boundaries.
+- [ ] Verify pools reduce only actual intersecting turf area; turf on both sides remains counted.
+- [ ] Verify functional setbacks reduce turf and roll planning; measurement annotations do not.
+- [ ] Verify visual-only objects never alter calculations.
+- [ ] Verify house/frontage logic: turf reaches uncovered house frontage; attached patios/decks/porches block only covered frontage.
+- [ ] Verify custom geometry and rounded/squared object edges produce consistent visual and calculated geometry.
+
+## Roll and production calculations
+
+- [ ] Use 14.5-ft usable roll width, not 15 ft.
+- [ ] Enforce 100-ft maximum roll length.
+- [ ] For each physical cut, round length up to a whole foot, then add 2-ft ordered allowance.
+- [ ] Keep width trim and ordered-length allowance separate.
+- [ ] Distinguish physical cut length, ordered length, installed area, ordered area, waste, and reusable remnants.
+- [ ] Full-width blockers create separate runs; combine only if a physically valid cutting layout fits.
+- [ ] Partial-width interior obstacles should generally be trimmed around rather than automatically splitting continuous rolls.
+- [ ] Edge obstacles should start/end affected runs at obstacle edges.
+- [ ] Verify grain direction, roll direction, and roll grouping independently.
+- [ ] Verify same-product fringe continuation with Yard Turf where physical layout permits; otherwise dedicated fringe. Zombie Together remains explicit opt-in.
+
+## Designer interaction and objects
+
+- [ ] Always-visible object labels/callouts when overlaps obscure names.
+- [ ] Clear selected-object identity/type.
+- [ ] Dynamic edge snapping that does not unexpectedly lock or force containment.
+- [ ] Preserve full physical footprints for partly out-of-boundary objects; only intersection is excluded.
+- [ ] Movable house; house, patio, deck move independently; appropriate edge snapping.
+- [ ] Default turf reaches house where no attached structure intervenes.
+- [ ] Rounded/squared corner choice for added objects, editable after creation.
+- [ ] Duplicate turf areas and yard objects with independent identities and preserved settings.
+- [ ] Patio rendered behind other objects but remains selectable; no calculation mutation from visual stacking.
+- [ ] Distinguish measurement annotations from functional setbacks.
+- [ ] Touch pan, pinch zoom, selection, object drag, draw gesture, and comfortable hit targets.
+- [ ] Full-screen Designer QA at desktop, iPhone-size, and iPad-size viewports.
+
+## Persistence and project workflow
+
+- [ ] Verify new project/reset does not leak prior project state.
+- [ ] Verify save/open restores drawing, dimensions, object/product settings, roll direction, and zoom.
+- [ ] Verify undo/redo around geometry edits, object moves, duplicate, and settings changes.
+- [ ] Verify numeric editing and invalid/partial input behavior.
+- [ ] Verify saved project data survives refresh/reopen.
+
+## Testing and evidence
+
+- [x] Typecheck clean in the December 17 pre-build check.
+- [x] Default test suite reported 2 passing tests in the December 17 pre-build check.
+- [ ] Explicit hook-specific test outcome confirmed (not conclusive in preserved record).
+- [ ] Capture and inspect Designer (not login page) on desktop.
+- [ ] Capture and inspect Designer on iPhone-size preview.
+- [ ] Capture and inspect Designer on iPad-size preview.
+- [ ] Physical-device test only if actually performed; do not infer from viewport emulation.
+- [ ] Add regression tests for custom shapes, intersections, roll rounding, obstacles, and persistence.
+
+## Phase 1 exit criteria
+
+All supported residential geometry calculates correctly; exclusions and partial footprints use true intersections; roll recommendations obey physical width/length/cut constraints and can be explained; Designer full-screen/touch/object editing works; undo/redo and persistence are verified; critical regression tests pass; source and documentation are synchronized to GitHub. Only then create the residential baseline release and start commercial/miniature-golf development.
