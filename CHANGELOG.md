@@ -40,3 +40,8 @@
 - Added Phase 1 verification items for preview-first rounded/squared turf and exclusion-polygon refinement with adjustable strength, area protection, and undo/revert.
 - Reaffirmed dark/light theme support and independently adjustable per-section/custom-angle roll direction, including recalculation and persistence requirements.
 - These documentation updates preserve the work scope; they do not claim the features are present or tested in the current Floot build.
+
+## 2026-12-17 — Earlier conversation-window reconciliation
+
+- Recovered and made explicit additional earlier design decisions: natural-language plan editing with preview/approval/undo; independently draggable/resizable/rotatable furniture and plants with overlap checks; multi-area and cross-area accounting; exact Production Recommendation Form roll grouping/numbering/fallback labels; exact missing-price wording; and geometry-preserving Putting Green + Fringe reclassification with full recalculation.
+- Added these to the not-yet-verified Floot register and Phase 1 acceptance coverage where applicable. These are preserved requirements, not claims of completed implementation.
