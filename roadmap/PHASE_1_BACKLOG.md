@@ -82,5 +82,5 @@ All supported residential geometry calculates correctly; exclusions and partial 
 - [ ] Furniture/plants can be dragged, resized, and rotated independently; overlap conflicts are checked; visual-only objects do not alter turf quantities unless explicitly classified as exclusions.
 - [ ] Multiple installation areas, named presets, exclusions, per-area/combined sqft, and cross-area optimization avoid double-counting.
 - [ ] Production form groups and numbers rolls by turf name/type and shows quantity, 14.5-ft usable width, ordered length, area, and entered price; unnamed groups use the approved fallback labels.
-- [ ] Missing-price text is exactly “N/A — Pricing not entered”; partial totals include only known-priced items.
+- [ ] Missing-price text is exactly “Price not included”; partial totals include only known-priced items. This supersedes the earlier draft wording “N/A — Pricing not entered.”
 - [ ] Putting Green + Fringe toggle reclassifies without geometry changes or double-counting and refreshes all dependent calculations and production outputs.
