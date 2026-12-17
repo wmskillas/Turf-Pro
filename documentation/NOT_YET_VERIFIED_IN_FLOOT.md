@@ -9,6 +9,17 @@
 - **Blocked:** Cannot be verified or implemented until a dependency/access limitation clears.
 - A requirement in this file is not proof of implementation or QA.
 
+## Recent design/build additions to reconcile against Floot
+
+These items were discussed or worked on in the December 15–16 sessions. Some may already have partial implementations in Floot; the current source must be inspected after the daily action limit resets. Do not mark complete based on earlier assistant statements alone.
+
+- [ ] **Toolbar actions:** verify Undo, Redo, Full Screen, and Options controls all work. The December 15 session recorded an implementation attempt for toolbar actions; full-screen remains a known nonfunctional control in the December 17 audit. Confirm each control against current source and interactive behavior.
+- [ ] **2D roll/cut layout:** verify the optimizer's progression to a true 2D layout using shelf/row packing where appropriate. Preserve each section's grain/fiber direction and user-selected roll direction; respect 14.5-ft usable width, 100-ft maximum, and per-cut whole-foot rounding plus 2-ft allowance. Earlier implementation was reported, but typecheck/verification was not conclusive.
+- [ ] **Reusable remnant inventory:** the December 15 discussion identified remnant inventory as the next optimizer step. Track remnants distinctly from waste and only reuse compatible pieces when product, width, length, grain, and physical cutting layout permit. Treat this as pending until confirmed in source and tests.
+- [ ] **Shape refinement:** add preview-first rounded/squared refinement with adjustable strength for both turf and exclusion polygons; protect measured area from unintended changes and provide undo/revert. Verify geometry and calculations remain consistent.
+- [ ] **Theme support:** retain both dark and light modes and verify the user can switch between them without losing project state or reducing drawing/control usability.
+- [ ] **Per-section roll direction:** allow roll direction to be changed independently by section, including a custom angle; recalculate seams, cuts, waste, and material requirements. Keep roll unroll direction distinct from fiber/pile direction, show direction arrows, and persist settings in saved projects and relevant PDFs.
+
 ## Immediate residential Phase 1 verification and fixes
 
 - [ ] Full-screen editing: real expanded mode; all drawing/editing tools remain usable; clear exit control; preserve drawing, zoom, and selection entering/exiting; verify Designer on desktop and phone/tablet previews. Physical-device testing must be reported separately.
