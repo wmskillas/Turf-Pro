@@ -35,7 +35,7 @@ The app is for design, estimating, and production handoff—not checkout, purcha
 ## 3. Designer canvas and editing
 
 - Overhead 2D plan with the house normally shown at the top; yard extends down from the house.
-- Compact Select, Draw, Add, and Measure tools; contextual selected-object inspector; undo/redo; zoom in/out; fit-to-view; rotation and resize; exact dimensions; duplicate/copy/paste; lock/unlock; alignment guides; snapping with temporary snap-off.
+- Compact Select, Draw, Add, and Measure tools; contextual selected-object inspector; functional undo/redo; full-screen/expanded editing; an options menu; zoom in/out; fit-to-view; rotation and resize; exact dimensions; duplicate/copy/paste; lock/unlock; alignment guides; snapping with temporary snap-off. Toolbar controls must perform their advertised actions, not be decorative.
 - Touch behavior: deliberate object dragging/drawing, two-finger pan, pinch zoom, comfortable touch targets, portrait and landscape layouts.
 - Distinguish canvas navigation gestures from drawing, selection, and object manipulation.
 - Full-screen control must enter a genuine expanded editing mode, keep drawing/editing tools usable, show a clear exit, and preserve drawing state, zoom, and selection on entry/exit. This is a known Phase 1 bug.
@@ -82,6 +82,7 @@ Snapping and house behavior:
 Object corner style:
 - User chooses rounded or squared corners when adding objects and can change the setting later.
 - The chosen style appears in the drawing and is reflected in geometry calculations.
+- Shape refinement for turf and excluded polygons: provide rounded/squared corner refinement with adjustable strength; preview the proposed change before applying; protect the measured area/area calculations from unintended drift; support undo/revert. Apply consistently to turf boundaries and exclusion polygons, not only decorative objects.
 - Advanced arbitrary shape picker/freeform object drawing is deferred to a later phase.
 
 ## 5. Measurements and setbacks
@@ -109,6 +110,8 @@ Critical physical assumptions:
 - Crew determines tape/adhesive use; do not automatically calculate quantities or pricing for these items.
 
 Geometry-based optimization is mandatory; do not rely solely on total square footage divided by roll capacity and do not guess with AI. Account for actual turf shape, orientation, obstacles, widths, lengths, grain direction, and physically feasible cutting.
+- The optimizer should progress from roll/run recommendations to a genuine 2D cutting/layout diagram using shelf/row packing where appropriate. The layout must preserve each section's assigned roll direction and grain/fiber direction, use the 14.5-ft usable width, obey the 100-ft maximum and per-cut rounded-length-plus-2-ft allowance, and show actual feasible cuts rather than area-only packing.
+- Track reusable remnant inventory separately from waste. Remnants may be proposed for reuse only when product, width, length, grain direction, and physical fit are compatible; do not silently treat scraps as interchangeable.
 
 Obstacle rules:
 - A full-width blocking obstacle can create separate turf runs. Separate runs may share one ordered roll only if their widths, cut lengths, grain direction, total physical layout, and max length make that possible.
