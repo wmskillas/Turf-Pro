@@ -147,7 +147,7 @@ Turf price library:
 - A project-specific price override must not change the shared library.
 - Preserve historical pricing snapshots when the library changes; update an existing project only by explicit user action.
 - “Other/Custom Turf” is project-specific, with user-entered name and price; do not silently add it to shared library.
-- If no price is entered, show “Price not included”; never invent $0 or an assumed price.
+- If no price is entered, show exactly “Price not included”; never invent $0 or an assumed price. In production recommendation rows, show only prices that were actually entered; use “Price not included” for missing values and calculate partial subtotals only from known-priced items. Do not substitute zero or imply an item is free.
 - Earlier SGW product pricing integration was considered, but current preference is manual per-square-foot pricing for smoother operation and fewer background calls.
 
 Ancillary materials:
@@ -156,7 +156,7 @@ Ancillary materials:
 - Geotextile is optional and may cover a user-defined portion.
 - Other materials can have manually entered quantities: tape, adhesive, nails/staples, infill, base, edging/perimeter restraints, drainage.
 - Do not auto-calculate tape or adhesive quantities.
-- No automatic wages/payroll.
+- No wages, pay, payroll, labor rates, or other company-tool financial calculations.
 
 Installation complexity/pricing:
 - Slope/grading complexity, trees/beds/pools/obstacles, hand cutting/detail trimming, and paver trimming may affect estimate pricing.
@@ -168,7 +168,7 @@ Installation complexity/pricing:
 
 ## 9. Estimates, production handoff, and PDFs
 
-- Automatic project pricing from area, product prices, and configured materials/complexity; user rejected a manual estimate-builder workflow.
+- Automatic project pricing only, calculated from area, product prices, and configured materials/complexity. The user explicitly removed/rejected the custom manual estimate-builder workflow; do not reintroduce manual estimate charges or a build-your-own line-item estimate builder.
 - No purchasing/checkout.
 - Preferred labels: “Recommended Materials,” “Production Requirements,” “Production Handoff.” Avoid “Place Order” / “Purchase Materials.”
 - Two separate PDFs:
@@ -178,7 +178,7 @@ Installation complexity/pricing:
 - Number rolls. Group fringe with Yard Turf when the same product is used.
 - Keep installed sqft separate from ordered material.
 - Ground preparation is separate.
-- Do not fabricate missing prices, tape/glue quantities, or labor/payroll.
+- Do not fabricate missing prices, tape/glue quantities, or labor/payroll/company financial calculations. Missing prices display exactly “Price not included.”
 
 ## 10. Projects, persistence, revisions, and portability
 
