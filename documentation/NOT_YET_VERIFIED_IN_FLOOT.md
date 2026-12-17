@@ -47,14 +47,14 @@ These items were discussed or worked on in the December 15–16 sessions. Some m
 - [ ] Search/select saved turf products; populate name and price.
 - [ ] Project-level price overrides do not mutate shared library; preserve historical pricing snapshots; explicit user action required to update a project from changed library pricing.
 - [ ] Project-only Other/Custom Turf; do not silently add it to shared library.
-- [ ] Missing prices display **Price not included**; never invent a price or treat missing as $0.
+- [ ] Missing prices display exactly **Price not included**; never invent a price or treat missing as $0. Production rows show this exact text for unpriced items; subtotals include only known-priced items.
 - [ ] Manual per-sqft turf pricing is preferred over background SGW pricing API calls.
 - [ ] Weed barrier and gopher mesh quantity/coverage calculations based on actual turf installation area, excluding pools/patios/beds/non-turf surfaces and accounting for coverage/waste/roll count.
 - [ ] Optional geotextile with user-defined coverage portion.
 - [ ] Manual quantities for tape, adhesive, nails/staples, infill, base, edging/perimeter restraints, and drainage. Do not auto-calculate tape or adhesive quantities.
 - [ ] Installation complexity: slope/grading, trees/beds/pools/obstacles, hand cutting/detail trimming, paver trimming; count where possible and allow manual adjustments.
 - [ ] Distinguish hand-cut pavers from paver ribboning; optional separate user-entered business prices.
-- [ ] No wages/payroll calculations.
+- [ ] No wages, pay, payroll, labor rates, or other company-tool financial calculations.
 
 ## Putting green, fringe, and hole accessories — later phase
 
@@ -77,7 +77,7 @@ These items were discussed or worked on in the December 15–16 sessions. Some m
 - [ ] No purchasing, checkout, supplier ordering, or automatic order placement.
 - [ ] Ground preparation remains separate.
 - [ ] No fabricated missing prices, tape/glue quantities, or labor/payroll.
-- [ ] Automatic estimate calculation from area, product prices, configured materials, and complexity; not a manual estimate-builder workflow.
+- [ ] Automatic estimate calculation from area, product prices, configured materials, and complexity only. The custom/manual estimate builder was explicitly removed; do not add manual estimate charges or a build-your-own line-item estimate workflow.
 - [ ] Calculation transparency, production warnings/review checklist, and explicit manual production overrides.
 
 ## Projects, revisions, backup, and portability — later phase
@@ -117,5 +117,5 @@ The following requirements were recovered from earlier TurfPlan Pro design conve
 - [ ] Furniture and plant objects: drag, resize, rotate independently; overlap checking; visual-only by default unless explicitly marked as turf exclusions.
 - [ ] Multi-area setup: exact named presets, multiple areas, exclusions, per-area and combined square footage, cross-area roll optimization, and no double-counting.
 - [ ] Production Recommendation Form: group by turf name/type, number each roll, show quantity, 14.5-ft usable width, length, area, and entered price; default unnamed groups to “Putting Green Turf” or “Yard Turf.”
-- [ ] Exact missing-price treatment: “N/A — Pricing not entered”; show only known-priced subtotals/partial totals and never treat missing price as zero/free.
+- [ ] Exact missing-price treatment: **“Price not included”** (this supersedes the earlier draft wording “N/A — Pricing not entered”); show only known-priced subtotals/partial totals and never treat missing price as zero/free.
 - [ ] Putting Green + Fringe checkbox reclassifies without changing/deleting geometry; selected/unselected states move area between special-install and Yard Turf classification without double-counting and trigger recalculation of quantities, pricing, totals, roll recommendations, and production PDF.
