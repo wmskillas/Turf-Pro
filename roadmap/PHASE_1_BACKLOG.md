@@ -18,6 +18,9 @@ This is the working bug/feature checklist for the active phase. Every item below
 - [ ] Verify visual-only objects never alter calculations.
 - [ ] Verify house/frontage logic: turf reaches uncovered house frontage; attached patios/decks/porches block only covered frontage.
 - [ ] Verify custom geometry and rounded/squared object edges produce consistent visual and calculated geometry.
+- [ ] Shape refinement for turf and exclusion polygons: preview-first, adjustable rounded/squared strength, area protection, undo/revert; verify geometry and area calculations remain consistent.
+- [ ] Verify light/dark theme switching preserves drawing usability and project state.
+- [ ] Verify Undo, Redo, Full Screen, and Options toolbar controls all perform their advertised actions.
 
 ## Roll and production calculations
 
@@ -30,6 +33,9 @@ This is the working bug/feature checklist for the active phase. Every item below
 - [ ] Partial-width interior obstacles should generally be trimmed around rather than automatically splitting continuous rolls.
 - [ ] Edge obstacles should start/end affected runs at obstacle edges.
 - [ ] Verify grain direction, roll direction, and roll grouping independently.
+- [ ] Verify per-section roll direction and custom-angle controls; confirm recalculation of seams, cuts, waste, and material requirements, plus persistence in projects/PDFs.
+- [ ] Verify the 2D shelf/row-packed roll layout reflects physically feasible cuts and preserves grain/fiber direction, 14.5-ft usable width, 100-ft maximum, and per-cut rounding plus 2-ft allowance.
+- [ ] Verify reusable remnant inventory is distinct from waste and only proposes physically/product/grain-compatible reuse.
 - [ ] Verify same-product fringe continuation with Yard Turf where physical layout permits; otherwise dedicated fringe. Zombie Together remains explicit opt-in.
 
 ## Designer interaction and objects
