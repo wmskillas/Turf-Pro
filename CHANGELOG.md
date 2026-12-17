@@ -45,3 +45,12 @@
 
 - Recovered and made explicit additional earlier design decisions: natural-language plan editing with preview/approval/undo; independently draggable/resizable/rotatable furniture and plants with overlap checks; multi-area and cross-area accounting; exact Production Recommendation Form roll grouping/numbering/fallback labels; exact missing-price wording; and geometry-preserving Putting Green + Fringe reclassification with full recalculation.
 - Added these to the not-yet-verified Floot register and Phase 1 acceptance coverage where applicable. These are preserved requirements, not claims of completed implementation.
+
+
+## 2026-12-17 — Historical decision clarification
+
+- Reconciled recovered message-level context: the custom/manual estimate builder was explicitly removed. Pricing must remain automatic from the approved inputs; do not add manual estimate charges or a build-your-own line-item estimate workflow.
+- Clarified the exclusion boundary: no wages, pay, payroll, labor rates, or other company-tool financial calculations.
+- Standardized the exact missing-price display to **“Price not included”**. This supersedes an earlier draft phrase, “N/A — Pricing not entered”; unpriced items are never treated as zero/free, and partial subtotals include only known-priced items.
+- Reconfirmed approval of the saved Material Price Library and project revision/change tracking with historical pricing snapshots, and production cutting diagrams with numbered rolls, physical cuts, seams, grain direction, and compatible reusable remnants.
+- These updates reflect recovered decisions, not verification of implementation in Floot. Full original transcripts for all user-supplied ChatGPT links were not accessible during this review.
