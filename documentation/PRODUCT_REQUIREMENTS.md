@@ -237,3 +237,11 @@ Playground design is deferred until commercial phases are completed and tested. 
 - Missing prices remain missing, not zero.
 - A completed test is not the same as physical-device validation.
 - Requirements in this document include planned work; check roadmap status before describing any feature as implemented.
+
+## 14. Earlier conversation-window requirements recovered and made explicit
+
+- Natural-language in-app editing: allow a user to describe a desired plan change conversationally. Before applying a change, show a preview and the affected geometry/measurements/area/roll results; require user approval; support undo. An approved edit must update the drawing, measurements, classifications, and roll optimization consistently. Never silently apply a destructive or calculation-changing interpretation.
+- Furniture and plant objects: provide visual furniture and plant objects that can be dragged, resized, and rotated independently. Check for overlaps and communicate conflicts without silently moving or deleting objects. Visual-only furniture/plants do not subtract turf unless the user explicitly classifies them as exclusions.
+- Installation-area presets and combinations remain exactly as listed in Section 2; allow multiple installation areas, exclusions, per-area and combined square footage, and cross-area roll optimization without double-counting shared/overlapping geometry.
+- Production Recommendation Form detail: group rolls under the turf product/name; individually number every roll; show quantity, 14.5-ft usable width, ordered length, area, and price where entered. If a group has no user-entered name, use “Putting Green Turf” or “Yard Turf” as appropriate. Missing pricing must read **“N/A — Pricing not entered”** and must not be represented as $0. Show known-priced subtotals/partial totals without implying unpriced materials are free.
+- Special-install classification control: selecting the combined **Putting Green + Fringe** option reclassifies the relevant area into the special-install group; clearing it returns the area to Yard Turf. This is a classification/pricing/production change only: do not delete or redraw geometry, do not double-count area, and immediately recalculate product quantities, prices, totals, roll recommendations, and the production document.
