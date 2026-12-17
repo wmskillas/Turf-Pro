@@ -1,2 +1,28 @@
-# Turf-Pro
-A Turf app that allows a user to build out yard planning, pricing, and quotes for turf install.
+# TurfPlan Pro
+
+A professional artificial-turf installation planning, 2D design, roll-optimization, materials, and estimating application. The active application is developed in Floot; this repository is its requirements, decision, change-history, and version-control home.
+
+## Current project status
+
+- **Development stage:** Residential Phase 1 stabilization.
+- **Floot project:** TurfPlan Pro — `93a32b17-0268-4173-928f-3e721ef49b14`.
+- **GitHub repository:** [wmskillas/Turf-Pro](https://github.com/wmskillas/Turf-Pro).
+- **Current code sync:** Pending. Floot's daily build-action quota was reached before a full source export could be completed. This repository currently documents the complete approved plan and known state; it is not yet a complete code backup.
+- **Formal release:** None. The first stable residential release will be created only after Phase 1 is finalized and verified, before commercial and miniature-golf development.
+
+## Start here
+
+- [Complete product requirements and design decisions](documentation/PRODUCT_REQUIREMENTS.md)
+- [Phased roadmap and feature status](roadmap/ROADMAP.md)
+- [Phase 1 bug and stabilization backlog](roadmap/PHASE_1_BACKLOG.md)
+- [Development, collaboration, and sync workflow](documentation/DEVELOPMENT_WORKFLOW.md)
+- [Changelog and decision history](CHANGELOG.md)
+- [December 17, 2026 pre-build check](testing/2026-12-17-pre-build-check.md)
+
+## Collaboration and sync policy
+
+Before every implementation batch, inspect both Floot and GitHub for work by other editors. Reconcile before editing; never overwrite unseen work. Group roughly 2–3 meaningful additions into a source-and-documentation sync. Update the changelog, test notes, and backlog with each sync. Create a formal version/release when the residential foundation is complete and verified.
+
+## Product boundary
+
+TurfPlan Pro is a design, estimating, and production-handoff tool. It does not place material orders or perform checkout. Use terms such as “Recommended Materials,” “Production Requirements,” and “Production Handoff.”
