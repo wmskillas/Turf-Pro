@@ -1,0 +1,99 @@
+# TurfPlan Pro — Approved Work Not Yet Verified in Floot
+
+**Purpose:** Preserve additions and decisions discussed/approved during the December 14–17, 2026 design and build sessions that are not confirmed as implemented in the current Floot project. This is a scope and verification register, not a claim that every item is absent from the app. Reconcile each item against the live Floot source after access resets. If a feature is already present, update its status with source/test evidence rather than duplicating it.
+
+## Status rules
+
+- **Not verified in Floot:** No adequate current-source and test evidence is recorded.
+- **Planned:** Approved for a later phase.
+- **Blocked:** Cannot be verified or implemented until a dependency/access limitation clears.
+- A requirement in this file is not proof of implementation or QA.
+
+## Immediate residential Phase 1 verification and fixes
+
+- [ ] Full-screen editing: real expanded mode; all drawing/editing tools remain usable; clear exit control; preserve drawing, zoom, and selection entering/exiting; verify Designer on desktop and phone/tablet previews. Physical-device testing must be reported separately.
+- [ ] Custom turf areas: circles and semicircles must contribute to installed sqft, material assignments, roll direction/count/length, exclusions, orientation, combined layouts, and production diagrams.
+- [ ] Save/open/autosave: persist and restore drawing, zoom, selection as appropriate, project state, and calculated values; verify new-project reset and reopening.
+- [ ] Undo/redo: verify geometry, object edits, numeric edits, zoom-related dirty state, and restoration behavior.
+- [ ] Dynamic edge snapping: snap toward relevant boundaries when appropriate, release naturally, avoid slivers, and never force partially-outside objects fully inside.
+- [ ] Object identity labels: overlapping objects must retain readable identity through labels/callouts/leader lines; selected-object type must be obvious.
+- [ ] Partial physical footprints: retain full object dimensions and subtract only the true intersection with the installation area; unknown partial dimensions must be labeled approximate.
+- [ ] Movable house/building: reposition and snap appropriately; house, patio, and deck remain independent; visual movement alone does not alter turf calculations.
+- [ ] Default house-edge turf boundary: turf reaches the house where no attached structure intervenes; structures block only their actual frontage; allow manual edits.
+- [ ] Rounded/squared object corners: choose on creation and change later; drawing and geometry must agree.
+- [ ] Measurement annotations vs functional setbacks: annotations are visual-only; real clearance strips/no-turf surfaces affect area and rolls.
+- [ ] Duplicate action: duplicate user-created turf areas and objects with settings/materials/style intact, unique identity, independent editing, and calculation inclusion.
+- [ ] Patio visual stacking: patio behind other objects but remains selectable/editable; newly added objects above it; no calculation side effects.
+- [ ] Numeric-input validation and exact measurement editing.
+- [ ] Roll accounting: 14.5-ft usable width (15-ft nominal less 6-in trim), 100-ft maximum, and for each physical cut round required length up to a whole foot then add a separate 2-ft ordered allowance.
+- [ ] Obstacle-aware roll production: full-width blockers can create separate runs; partial-width interior obstacles are trimmed around where feasible; edge blockers start/end affected runs at the obstacle edge; combine cuts only when the physical layout, grain, widths, lengths, and max length genuinely permit it.
+- [ ] Verify zoom persistence (60–150% clamp, reset/new project behavior, save/open, autosave, fit/reset controls) with regression coverage.
+- [ ] Touch interaction: deliberate draw/select/object drag; two-finger pan; pinch zoom; comfortable targets; portrait/landscape support; avoid disabling useful page scrolling or confusing canvas gestures.
+
+## Materials, pricing, and installation complexity — later phase
+
+- [ ] Saved Material Price Library with product name and manually entered price per sqft.
+- [ ] Search/select saved turf products; populate name and price.
+- [ ] Project-level price overrides do not mutate shared library; preserve historical pricing snapshots; explicit user action required to update a project from changed library pricing.
+- [ ] Project-only Other/Custom Turf; do not silently add it to shared library.
+- [ ] Missing prices display **Price not included**; never invent a price or treat missing as $0.
+- [ ] Manual per-sqft turf pricing is preferred over background SGW pricing API calls.
+- [ ] Weed barrier and gopher mesh quantity/coverage calculations based on actual turf installation area, excluding pools/patios/beds/non-turf surfaces and accounting for coverage/waste/roll count.
+- [ ] Optional geotextile with user-defined coverage portion.
+- [ ] Manual quantities for tape, adhesive, nails/staples, infill, base, edging/perimeter restraints, and drainage. Do not auto-calculate tape or adhesive quantities.
+- [ ] Installation complexity: slope/grading, trees/beds/pools/obstacles, hand cutting/detail trimming, paver trimming; count where possible and allow manual adjustments.
+- [ ] Distinguish hand-cut pavers from paver ribboning; optional separate user-entered business prices.
+- [ ] No wages/payroll calculations.
+
+## Putting green, fringe, and hole accessories — later phase
+
+- [ ] Multiple putting-green turf products and custom sqft inputs for green and fringe.
+- [ ] One combined **Putting Green + Fringe** control. When selected, green/fringe are a special-install group; when unselected, both classify as Yard Turf without changing geometry.
+- [ ] Green surface may have its own product/price. Fringe defaults to Yard Turf product/price; no separate fringe price by default; custom fringe product/price remains optional.
+- [ ] Fringe material cost uses Yard Turf's entered price when defaulted to Yard Turf.
+- [ ] Default fringe production is one dedicated full roll for seam quality.
+- [ ] **Zombie Together** is explicit opt-in for compatible remnant assembly; never silently combine pieces.
+- [ ] Same-product fringe may continue an existing Yard Turf roll/run when geometry, roll limits, grain, and actual cutting layout make it physically feasible; prefer this valid continuous option when it reduces seams/waste, otherwise use a dedicated roll.
+- [ ] Multiple numbered, movable/removable holes/flags; one complete Hole Kit per designed hole; user can adjust extras.
+- [ ] Optional Residential Cup Covers.
+
+## Production handoff, estimates, and PDFs — later phase
+
+- [ ] Separate customer Design/Rendering PDF (no seams) and Production Recommendation Form/PDF (production seams/cuts visible).
+- [ ] Production form/PDF includes installation area; turf ordered grouped by product/type; every individual roll and dimensions; nominal vs usable width; physical cut and ordered lengths; ordered quantity/area; entered prices/subtotals/partial totals only when supplied; accessories; notes; cutting diagram; grain direction; reusable remnants.
+- [ ] Clearly distinguish installed sqft from ordered material area/length.
+- [ ] Use **Recommended Materials**, **Production Requirements**, and **Production Handoff** terminology.
+- [ ] No purchasing, checkout, supplier ordering, or automatic order placement.
+- [ ] Ground preparation remains separate.
+- [ ] No fabricated missing prices, tape/glue quantities, or labor/payroll.
+- [ ] Automatic estimate calculation from area, product prices, configured materials, and complexity; not a manual estimate-builder workflow.
+- [ ] Calculation transparency, production warnings/review checklist, and explicit manual production overrides.
+
+## Projects, revisions, backup, and portability — later phase
+
+- [ ] Per-user sign-in and saved projects.
+- [ ] Named/versioned snapshots with timestamps, active/current state, and chronological history.
+- [ ] Compare any two revisions visually and numerically: installed sqft, sqft by product, rolls/lengths, waste/remnants, seams, and costs.
+- [ ] Distinguish geometry/design changes from pricing-only changes.
+- [ ] Restore a revision as active without mutating the saved snapshot; recompute derived values; preserve per-revision price snapshots.
+- [ ] Complete editable project backup/export/import: geometry, editable objects, assignments, measurements, pricing snapshots, revisions, and production recommendations.
+- [ ] Project photos and notes for pre-install conditions, difficult areas, drainage/grading, production instructions, internal notes, and handoff.
+
+## Commercial and future product paths
+
+- [ ] New Project → Residential Installation or Commercial Installation.
+- [ ] Commercial Installation → General Commercial Installation or Miniature Golf Course.
+- [ ] General commercial: large properties, multiple zones, standalone greens, per-zone products/prices/directions, complex shapes/exclusions, production optimization, estimates/PDFs, scale/performance.
+- [ ] Miniature golf: indoor/outdoor course modes; outdoor property/landscape and indoor interior layout; custom contours, holes/cups, fairways, tee areas, fringe, obstacles, turf products, ramps, tunnels, bridges, decorative features, estimates, and production handoff.
+- [ ] Playground design remains deferred until commercial work is completed and tested.
+- [ ] Satellite mapping/address lookup/tracing remains later roadmap work; manual drawing stays fully capable, and satellite suggestions must be editable and installer-confirmed, not treated as survey-grade.
+
+## Release gate
+
+Do not create the first formal residential release until Phase 1 exit criteria are tested and verified. Record the exact Floot checkpoint/project version and Git commit SHA. Release the residential baseline before starting commercial and miniature-golf implementation.
+
+See also:
+- [Complete product requirements](PRODUCT_REQUIREMENTS.md)
+- [Phased roadmap](../roadmap/ROADMAP.md)
+- [Phase 1 backlog](../roadmap/PHASE_1_BACKLOG.md)
+- [Development workflow](DEVELOPMENT_WORKFLOW.md)
