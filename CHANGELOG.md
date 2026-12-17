@@ -1,0 +1,27 @@
+# TurfPlan Pro Changelog and Decision History
+
+## 2026-12-17 — Requirements baseline and repository setup
+
+- Confirmed target repository: `wmskillas/Turf-Pro`.
+- Preserved the complete discussed product requirements, design decisions, roll assumptions, putting-green/fringe rules, materials/pricing, PDFs, project history, commercial roadmap, and miniature-golf roadmap in `documentation/PRODUCT_REQUIREMENTS.md`.
+- Added phased roadmap, Phase 1 stabilization backlog, collaboration/sync workflow, and pre-build test record.
+- Recorded that features in the requirements documents are not automatically implemented; roadmap labels and test evidence determine status.
+- Recorded Floot pre-build results: typecheck clean; default suite reported two passing tests; hook-specific test result not conclusive.
+- Desktop, iPhone-size, and iPad-size screenshot jobs completed but captured login page rather than Designer; therefore they do not verify Designer behavior.
+- Floot daily build-action quota blocked full source inspection/export. Full source backup remains pending.
+- No formal release created. Residential release remains gated on Phase 1 exit criteria.
+
+## Decision log — key approved rules
+
+- Use 14.5 ft usable width for roll calculations; 15 ft is nominal only.
+- Max roll length is 100 ft.
+- Round each physical cut length up to whole foot, then add 2 ft ordered allowance.
+- Default unroll direction is toward the house; distinguish roll direction from pile/fiber direction.
+- Geometry-based optimization must respect physical cuts, obstacle geometry, grain, and length limits.
+- Putting-green fringe defaults to Yard Turf product and price; special Putting Green + Fringe grouping is a single user control.
+- Same-product fringe may continue an existing Yard Turf roll when physically feasible; otherwise dedicated roll. Zombie Together is explicit opt-in.
+- Missing prices display “Price not included,” not zero.
+- Design PDF hides seams; Production PDF shows seams and cutting/roll details.
+- Measurement annotations do not affect turf calculations; functional setbacks do.
+- App is not a purchasing/checkout system.
+- Finalize and release residential baseline before commercial and miniature-golf development.
