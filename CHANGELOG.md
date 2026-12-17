@@ -11,6 +11,12 @@
 - Floot daily build-action quota blocked full source inspection/export. Full source backup remains pending.
 - No formal release created. Residential release remains gated on Phase 1 exit criteria.
 
+## 2026-12-17 — Discussion additions preserved outside the current Floot build
+
+- Added an explicit not-yet-verified implementation gap register so approved discussions that are not confirmed in Floot remain tracked in GitHub rather than being lost between build sessions.
+- Clarified the separate **Production Recommendation Form/PDF** requirement: installation area, turf ordered by product/type, each individual roll, user-entered prices/subtotals only, production notes, and a clear distinction between installed area and ordered material. It is a handoff recommendation, never an order or checkout flow.
+- Reconfirmed that all roadmap items and requirements marked unverified/planned are preserved as GitHub scope, not represented as completed Floot features.
+
 ## Decision log — key approved rules
 
 - Use 14.5 ft usable width for roll calculations; 15 ft is nominal only.
