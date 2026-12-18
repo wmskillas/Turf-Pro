@@ -129,3 +129,14 @@
 - Require exact test outcomes and explicit unverified status; source presence alone is not proof of working behavior.
 - Plan to add password protection after the first Heroku deployment, protecting backend/API access and data as well as the visible site.
 - This records the agreed workflow only. No Heroku app has been created or deployed, and the complete Floot application source has not yet been synchronized to GitHub.
+
+
+## 2026-12-18 — Free hosting alternatives reviewed
+
+- Reviewed alternatives to the previously selected Heroku development host for a $0 live testing environment.
+- Recorded Render as the first alternative to evaluate for a full-stack Node application, with its free-service sleep behavior and free Postgres retention limitations treated as material tradeoffs.
+- Recorded Cloudflare Workers as a possible serverless option that would require checking runtime compatibility and adapting backend code; Vercel Hobby as a possible frontend/serverless option with usage and project-scope constraints; and GitHub Pages as unsuitable for the current full-stack application because it is static hosting only.
+- No hosting decision was changed: **Heroku remains the previously approved direction; Render is an alternative to investigate, not an approved replacement.**
+- No platform is considered unlimited. Before selecting a free tier, verify current build/deploy, file/asset size, storage, bandwidth, CPU/runtime, database lifetime, sleeping, and commercial-use restrictions.
+- Keep GitHub as the source of truth. Prefer Git-connected deployment over manual uploads, but do not describe this as removing provider-side deployment or artifact limits.
+- No application source was deployed and no hosting app/database was created as part of this review.
