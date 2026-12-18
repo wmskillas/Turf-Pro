@@ -156,3 +156,12 @@
 - User asked to pause the Heroku decision and defer hosting-provider selection while better options are considered.
 - Updated the development workflow, README, and source-sync dashboard to remove Heroku as the currently selected/approved deployment direction.
 - No hosting configuration, deployment, database provisioning, or password-gate implementation was performed. GitHub remains the source of truth; any future provider will require an explicit decision before deployment.
+
+
+## 2026-12-18 — Project documentation synchronized into Floot
+
+- Pushed the latest hosting-decision updates to GitHub: Heroku paused, no hosting provider currently selected, and no deployment authorized.
+- Copied current GitHub project documentation into Floot's private development folder, including product requirements, estimator/proposal design, implementation and verification status, workflow, roadmap, backlog, changelog, README, pre-build check, and source-sync dashboard (11 unique project-control documents total).
+- Re-ran Floot typecheck (clean) and tests: all 5 spec files passed, 0 failed (3 default specs plus 2 hook specs run explicitly).
+- Created Floot checkpoint `3905e75f-e6c9-4c95-ab41-352320b19aa3`.
+- No application behavior was changed in this documentation synchronization batch; application-source parity remains 0% Floot → GitHub and N/A GitHub → Floot until code files are synchronized and verified.
