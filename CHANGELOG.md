@@ -108,3 +108,13 @@
 - Clarified that retaining walls are excluded from the saved Rock Installation pricing library.
 - Each project has independently editable internal/base cost and customer-facing price amounts for retaining-wall work.
 - Added Floot verification items to ensure retaining-wall prices are not saved or reused as library entries.
+
+
+## 2026-12-18 — Floot implementation audit and GitHub status tracking
+
+- Inspected the current Floot project file inventory and main Designer source; recorded the Floot project version and latest visible checkpoint in `documentation/FLOOT_IMPLEMENTATION_STATUS.md`.
+- Added checkmarks for source-present implementation foundations, including the Designer shell/tools, basic shape/object editing, preliminary area and roll calculations, account-backed project save/open, editing history controls, fullscreen code path, zoom persistence, and theme switch.
+- Kept acceptance/QA boxes open where behavior has not been verified; source presence is not treated as a passing test or release approval.
+- Recorded major incomplete areas: production-exact roll optimization, reusable material library, full estimator, putting-green and rock-pricing workflows (including project-only retaining-wall pricing), customer proposal, PDFs, revision management, and commercial/minigolf modes.
+- Updated README, roadmap, Phase 1 backlog guidance, and the not-yet-verified register to point to the audited implementation status.
+- Full Floot source export/sync to GitHub remains pending; no formal release or complete source backup is claimed.
