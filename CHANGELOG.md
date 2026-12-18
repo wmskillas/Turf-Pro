@@ -73,3 +73,15 @@
 - Added Nails to the ancillary estimator list with quantity entered as number of boxes.
 - Ancillary estimate totals use the entered quantity and applicable unit price; missing prices remain clearly marked “Price not included.”
 - These are requirements recorded in GitHub; Floot implementation has not yet been verified.
+
+
+## 2026-12-18 — Project proposal pricing and payment presentation
+
+- Added a separate estimator/proposal design addendum covering editable main-yard and optional putting-green project prices, a simple inclusion slider, custom project scope of work, and a simplified customer-facing proposal.
+- Customer proposal defaults to job name and total price, turf type, scope of work, and putting-green inclusion rather than a receipt-style itemized material price list.
+- Added the preferred payment presentation: green cash/check card with inset white price box, blue credit-card option, and visually distinct lavender financing panel with selectable monthly-payment offers.
+- Removed the customer-facing explanatory phrase “Includes a 3% payment adjustment.” The credit-card rate is provisional/configurable because the user has not confirmed that 3% is correct.
+- Recorded financing offers as 12 months at 0%, 5 years at 7.99%, and 10 years at 8.99%, with monthly payment estimates subject to lender-term confirmation before production use.
+- Added custom project-level labor amount and preserved the distinction between internal purchase costs and user-entered customer prices.
+- Margin control (proposed 15%–40%) and its calculation base remain to be confirmed; do not apply margin twice to materials already priced for the customer.
+- These are documented design requirements only. Floot implementation and lender/payment-term verification remain pending.
