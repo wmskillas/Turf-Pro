@@ -60,8 +60,8 @@ Use the supplied customer screenshot as the visual reference for the payment sec
 - Credit-card payment in a separate blue-accented section.
 - Do not show the sentence “Includes a 3% payment adjustment” under the customer-facing credit-card option.
 - Keep the cash/check price visible as the primary project-price reference while a customer views financing.
-- Customer-facing financing selection should be interactive: the customer can switch among enabled financing offers, and the selected option's monthly payment and terms update/highlight without changing the underlying project price.
-- Estimator user can enable/disable which financing offers are available for a specific proposal.
+- Financing is informational only in TurfPlan Pro. Display available offers and estimated monthly payments. Customers may switch/highlight an offer to view its terms, but any application, approval, agreement, and payment arrangement happen separately through the financing provider, outside TurfPlan Pro. Do not build lender integration, credit applications, loan origination, financing approval, loan servicing, or financing-payment processing into this app.
+- Estimator user can enable/disable which financing offers are displayed for a specific proposal. Displaying an offer does not initiate an application or establish financing.
 
 ### Payment terms and provisional rules
 
@@ -74,7 +74,7 @@ Use the supplied customer screenshot as the visual reference for the payment sec
 - Show estimated monthly payment, term, and rate for each enabled financing offer.
 - Financing calculation details require lender confirmation before production use: verify APR vs nominal interest wording, fees, down-payment assumptions, payment schedule, promotional/deferred-interest conditions, eligibility, and approved disclosures. Do not present illustrative amortization estimates as lender-approved quotes.
 - Financing should be calculated independently from the credit-card adjustment unless the financing provider's approved terms explicitly require otherwise.
-- Do not claim or imply financing approval; include appropriate lender/credit approval qualification language as required by the provider.
+- Do not claim or imply financing approval. Clearly indicate that financing is offered and arranged separately through the provider, subject to provider terms and credit approval. Do not collect credit application data.
 
 ## 6. Customer proposal and internal privacy
 
@@ -93,3 +93,15 @@ Everything in this addendum is a recorded design/requirements decision, not proo
 - Customer-side financing switching and selected-state display.
 - Responsive behavior on desktop, tablet, and phone.
 - Lender terms and credit-card adjustment before production release.
+
+
+## 8. Explicit financing boundary — no in-app financing
+
+TurfPlan Pro only displays financing information as a customer-facing payment option. It does not provide financing.
+
+- The proposal may show each enabled offer's term, stated rate/APR, and estimated monthly payment.
+- The customer may select/highlight an offer to review its details, but this is a display preference only.
+- Any financing application, lender review, approval, agreement, and payment arrangement take place separately with the financing provider, outside TurfPlan Pro.
+- Do not build lender/API integration, credit applications, credit-data collection, loan origination, financing approval, loan servicing, or financing payment processing into TurfPlan Pro.
+- Do not represent an in-app selection as an application, reservation, acceptance, approval, or commitment.
+- Clearly label monthly payments as estimates and show provider-required terms/disclosures once verified.
