@@ -140,3 +140,12 @@
 - No platform is considered unlimited. Before selecting a free tier, verify current build/deploy, file/asset size, storage, bandwidth, CPU/runtime, database lifetime, sleeping, and commercial-use restrictions.
 - Keep GitHub as the source of truth. Prefer Git-connected deployment over manual uploads, but do not describe this as removing provider-side deployment or artifact limits.
 - No application source was deployed and no hosting app/database was created as part of this review.
+
+
+## 2026-12-18 — Floot/GitHub sync baseline and progress dashboard
+
+- Renamed the Floot project metadata to **TurfPro Planner**.
+- Copied five current GitHub project-control documents into Floot's private `static/__dev/` folder: implementation status, approved work not yet verified, development workflow, phased roadmap, and Phase 1 backlog. These are internal development references and are not published app features.
+- Added a bidirectional source-parity dashboard in GitHub and Floot. It counts only verified application-source counterparts, not documentation.
+- Baseline: **Floot → GitHub application source parity is 0%** because none of the inspected Floot app source files have been mirrored. **GitHub → Floot is N/A** because GitHub currently has no deployable app source files. Five documentation files are synced separately and do not inflate the code percentage.
+- Next work order: inventory and export complete Floot source, reconcile runtime/backend dependencies, sync code and tests to GitHub, verify hashes, then update parity and test evidence. No deployment was performed.
