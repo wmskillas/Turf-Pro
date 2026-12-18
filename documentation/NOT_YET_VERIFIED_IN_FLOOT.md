@@ -141,3 +141,14 @@ The following requirements were recovered from earlier TurfPlan Pro design conve
 - [ ] Customer may switch/highlight offers to review details, but no application or financing transaction occurs in TurfPlan Pro.
 - [ ] No lender/API integration, credit application/data collection, loan origination, approval, servicing, or financing payment processing.
 - [ ] Customer-facing language clearly states financing must be applied for and arranged separately with the provider, subject to provider terms/approval.
+
+
+## 2026-12-18 — Rock installation pricing library awaiting Floot verification
+
+- [ ] Saved Rock Installation pricing entries support a name and separate internal base cost per sq. ft. and customer price per sq. ft.
+- [ ] Users can save, search, and select entries; selection populates both prices in the estimator.
+- [ ] Project-level overrides do not mutate the saved library entry.
+- [ ] Rock bed estimate uses measured square footage × customer price per sq. ft.; internal base cost remains private.
+- [ ] Retaining wall remains separately custom-priced as a project amount.
+- [ ] Rock Installation inclusion slider, preserved excluded price, editable component amount, and project-specific scope of work function correctly.
+- [ ] Customer proposal identifies the component as “Rock Installation” and does not expose internal base cost.
