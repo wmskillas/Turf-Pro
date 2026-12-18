@@ -101,3 +101,10 @@
 - Documented rock-bed pricing by measured square footage and customer price, with retaining walls remaining custom project-priced.
 - Recorded library selection, project override isolation, inclusion slider, component scope of work, and customer-facing privacy requirements.
 - Documentation only; Floot implementation remains pending verification.
+
+
+## 2026-12-18 — Retaining wall pricing is project-specific
+
+- Clarified that retaining walls are excluded from the saved Rock Installation pricing library.
+- Each project has independently editable internal/base cost and customer-facing price amounts for retaining-wall work.
+- Added Floot verification items to ensure retaining-wall prices are not saved or reused as library entries.
