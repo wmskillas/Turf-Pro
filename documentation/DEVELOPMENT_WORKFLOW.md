@@ -54,3 +54,23 @@ Floot daily build-action quota was reached during the December 17, 2026 session.
 - **Verification:** Record exact tests and outcomes, including failures and unverified areas. Never claim a feature works solely because source code exists.
 - **Private preview access:** The development deployment is intended to be access-restricted. Add password protection after the initial Heroku deployment, as requested by the user. Protect backend/API routes and data as well as the visible page; do not rely on a front-end-only password screen.
 - **Deployment safety:** Keep Heroku configuration secrets in Heroku config vars or another secret manager, never in Git. Use a separate development database/environment from any future production data. Verify rollback/redeploy options before changing the live preview.
+
+
+## Hosting alternatives reviewed — 2026-12-18
+
+- Heroku remains the approved planned deployment direction unless the user explicitly changes that decision.
+- Render is an alternative to evaluate for free full-stack development/testing. It is not yet selected or approved as a replacement. Its free service sleep behavior and free database retention must be considered.
+- Cloudflare Workers may be considered only if the application/backend is adapted to its serverless runtime and limits. Vercel Hobby may be considered for a frontend/serverless split, subject to its usage and project-scope rules. GitHub Pages is not a suitable host for the full-stack app.
+- Do not promise unlimited uploads or hosting. Check current provider limits for builds/deployments, artifact/file size, storage, bandwidth, runtime/CPU, database retention, sleep/idle behavior, and permitted use before committing to a platform.
+- Prefer connecting the GitHub source repository to a host rather than manually uploading build files. GitHub remains the source of truth and provider limits still apply.
+- No platform switch, deployment, or database provisioning is implied by this evaluation.
+
+## Resume-work review checkpoint
+
+At the start of the next TurfPro Planner work session, before implementing new features or declaring progress complete:
+
+1. Review documentation/FLOOT_IMPLEMENTATION_STATUS.md, especially **Implemented only partially / not production-complete**, **Not yet implemented**, and **Verification evidence and limitations**.
+2. Review documentation/NOT_YET_VERIFIED_IN_FLOOT.md and the active Phase 1 backlog. Prioritize items previously identified as approximate, incomplete, risky, or requiring more development/behavioral QA.
+3. Reconfirm the known Phase 1 defects and acceptance checks, including production-exact roll/obstacle planning, full-screen editing, circle/semicircle calculations, authenticated project persistence, and responsive/touch behavior.
+4. Reconcile the current Floot project and GitHub state before making changes. Do not infer completion from source presence.
+5. Keep a clear record of what is implemented, what still needs development, what was tested, and what remains unverified.
