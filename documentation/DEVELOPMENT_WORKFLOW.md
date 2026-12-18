@@ -43,23 +43,23 @@
 
 Floot daily build-action quota was reached during the December 17, 2026 session. Floot reads/exports are blocked until the quota resets. Requirements and planning documents can be committed from the preserved project discussion; source files must wait for a verified fresh Floot export.
 
-## TurfPro Planner GitHub-to-Heroku workflow
+## TurfPro Planner GitHub and hosting workflow
 
 - **Project name:** Use **TurfPro Planner** consistently for the application, development environment, documentation, and deployment identity. Preserve historical references to the former working name where needed to explain prior decisions.
 - **GitHub is the source of truth:** All application code, configuration (excluding secrets), tests, documentation, and change history must be committed to the repository. A deployment is not a substitute for a GitHub commit.
-- **Heroku is the planned live development host:** Deploy the full-stack application from the GitHub-managed source after the source has been synchronized and its runtime/backend dependencies are understood. Do not assume the existing Floot backend can be copied unchanged; verify authentication, project persistence, and database behavior in the Heroku environment.
-- **Ask before every Heroku deployment:** When preparing a GitHub upload/push, explicitly ask the user whether the same changes should also be deployed to Heroku. Do not deploy without the user's affirmative choice for that upload.
+- **Hosting decision is open:** The user has paused the Heroku decision. Do not configure or deploy to Heroku for now. Evaluate better alternatives later, including free/low-cost full-stack hosts, with current pricing, resource limits, persistence, and operational tradeoffs.
+- **No automatic host deployment:** A GitHub push is not permission to deploy anywhere. Ask before deploying to any hosting provider once a provider has been selected.
 - **Change documentation:** For each meaningful code change, update the changelog with what changed, why it changed, affected requirements/features, and the relevant commit. Keep implementation status and testing evidence current.
 - **Code comments:** Add concise, useful comments for non-obvious algorithms, business rules, geometry/roll constraints, data transformations, and significant decisions. Comments should explain intent and rationale, not restate obvious syntax.
 - **Verification:** Record exact tests and outcomes, including failures and unverified areas. Never claim a feature works solely because source code exists.
-- **Private preview access:** The development deployment is intended to be access-restricted. Add password protection after the initial Heroku deployment, as requested by the user. Protect backend/API routes and data as well as the visible page; do not rely on a front-end-only password screen.
-- **Deployment safety:** Keep Heroku configuration secrets in Heroku config vars or another secret manager, never in Git. Use a separate development database/environment from any future production data. Verify rollback/redeploy options before changing the live preview.
+- **Private preview access:** Any future shared development deployment is intended to be access-restricted. Decide the hosting and access-control approach before deployment. Protect backend/API routes and data as well as the visible page; do not rely on a front-end-only password screen.
+- **Deployment safety:** Keep all hosting secrets in provider config vars or another secret manager, never in Git. Use a separate development database/environment from any future production data. Verify rollback/redeploy options before changing a live preview.
 
 
 ## Hosting alternatives reviewed — 2026-12-18
 
-- Heroku remains the approved planned deployment direction unless the user explicitly changes that decision.
-- Render is an alternative to evaluate for free full-stack development/testing. It is not yet selected or approved as a replacement. Its free service sleep behavior and free database retention must be considered.
+- The user has paused the Heroku decision. Heroku is not currently selected for deployment.
+- Render remains one possible alternative to evaluate for free full-stack development/testing, not a selected provider. Its free service sleep behavior and free database retention must be considered.
 - Cloudflare Workers may be considered only if the application/backend is adapted to its serverless runtime and limits. Vercel Hobby may be considered for a frontend/serverless split, subject to its usage and project-scope rules. GitHub Pages is not a suitable host for the full-stack app.
 - Do not promise unlimited uploads or hosting. Check current provider limits for builds/deployments, artifact/file size, storage, bandwidth, runtime/CPU, database retention, sleep/idle behavior, and permitted use before committing to a platform.
 - Prefer connecting the GitHub source repository to a host rather than manually uploading build files. GitHub remains the source of truth and provider limits still apply.
