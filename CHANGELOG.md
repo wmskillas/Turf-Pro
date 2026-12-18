@@ -49,8 +49,19 @@
 
 ## 2026-12-17 — Historical decision clarification
 
-- Reconciled recovered message-level context: the custom/manual estimate builder was explicitly removed. Pricing must remain automatic from the approved inputs; do not add manual estimate charges or a build-your-own line-item estimate workflow.
+- Earlier recovered context had removed the custom/manual estimate builder. The user has now clarified that the controlled Estimate tool should be retained, with separate turf purchase cost and customer selling price, plus an internal buffer that is not exposed as a “Buffer” customer line item. This supersedes the earlier blanket removal of the estimator, but does not authorize an unrestricted arbitrary line-item builder.
+- Added estimator inputs for Base in cubic yards and Infill in bags, with product choices EnviroFill, CleanFill, Silica Sand, and ZeoFill; the first three have sizing choices 16/30, 12/20, and 30/50.
 - Clarified the exclusion boundary: no wages, pay, payroll, labor rates, or other company-tool financial calculations.
 - Standardized the exact missing-price display to **“Price not included”**. This supersedes an earlier draft phrase, “N/A — Pricing not entered”; unpriced items are never treated as zero/free, and partial subtotals include only known-priced items.
 - Reconfirmed approval of the saved Material Price Library and project revision/change tracking with historical pricing snapshots, and production cutting diagrams with numbered rolls, physical cuts, seams, grain direction, and compatible reusable remnants.
 - These updates reflect recovered decisions, not verification of implementation in Floot. Full original transcripts for all user-supplied ChatGPT links were not accessible during this review.
+
+
+## 2026-12-18 — Controlled estimator and ancillary material inputs
+
+- Reinstated the controlled Estimate tool after the user clarified that it should be retained; this supersedes the earlier blanket removal of the estimator/custom-estimate-builder direction.
+- Separated turf purchase cost (for ordering/internal cost analysis) from customer-facing turf selling price.
+- Added Base quantity entry in cubic yards and Infill quantity entry as a user-entered number of bags.
+- Added infill product choices: EnviroFill, CleanFill, Silica Sand, and ZeoFill. EnviroFill, CleanFill, and Silica Sand offer 16/30, 12/20, and 30/50 sizing; ZeoFill has no sizing selector under the current requirement.
+- Preserved the guardrail against an unrestricted arbitrary line-item builder. An internal buffer may be included in the estimator but must not appear to the customer under a “Buffer” label; its customer-facing allocation/presentation is still awaiting clarification.
+- These are approved requirements, not claims that the Floot app has been updated or that the estimator is implemented.
