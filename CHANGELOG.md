@@ -1,4 +1,4 @@
-# TurfPlan Pro Changelog and Decision History
+# TurfPro Planner Changelog and Decision History
 
 ## 2026-12-17 — Requirements baseline and repository setup
 
@@ -118,3 +118,14 @@
 - Recorded major incomplete areas: production-exact roll optimization, reusable material library, full estimator, putting-green and rock-pricing workflows (including project-only retaining-wall pricing), customer proposal, PDFs, revision management, and commercial/minigolf modes.
 - Updated README, roadmap, Phase 1 backlog guidance, and the not-yet-verified register to point to the audited implementation status.
 - Full Floot source export/sync to GitHub remains pending; no formal release or complete source backup is claimed.
+
+
+## 2026-12-18 — GitHub and Heroku development workflow decision
+
+- Confirmed **TurfPro Planner** as the project/application name for the new development workflow.
+- Selected **Heroku** as the planned host for the live, full-stack development/testing deployment; GitHub remains the source of truth for application code, configuration (excluding secrets), tests, and documentation.
+- Established a user-approval checkpoint: whenever changes are prepared for upload/push to GitHub, ask whether the same changes should also be deployed to Heroku. Do not deploy without an affirmative response for that upload.
+- Required meaningful code changes to be documented with what changed, why, affected requirements/features, and relevant commit; add concise comments for non-obvious logic and important implementation decisions.
+- Require exact test outcomes and explicit unverified status; source presence alone is not proof of working behavior.
+- Plan to add password protection after the first Heroku deployment, protecting backend/API access and data as well as the visible site.
+- This records the agreed workflow only. No Heroku app has been created or deployed, and the complete Floot application source has not yet been synchronized to GitHub.
