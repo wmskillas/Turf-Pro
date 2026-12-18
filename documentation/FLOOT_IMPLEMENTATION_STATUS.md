@@ -1,0 +1,82 @@
+# Floot Implementation Status — 2026-12-18
+
+**Purpose:** Record what is present in the live Floot project source, what remains incomplete, and what still needs behavioral QA. This file is an implementation snapshot, not a release certification.
+
+## Source audited
+
+- Floot project: **TurfPlan Pro**
+- Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
+- Main page: `pages/_index.tsx`
+- Floot project version reported by file inventory: `1797524024405`
+- Latest visible Floot checkpoint: **Stabilized roll ordering and canvas editing** (2026-12-17 16:13 UTC)
+- GitHub branch: `main`
+- Audit date: 2026-12-18
+
+A current Floot source inventory and the main Designer page were inspected. The source is **not yet fully mirrored into GitHub**. Do not treat this document as a complete source backup or a published/released app.
+
+## Implemented in Floot source
+
+The following have corresponding code in the inspected Floot project. A checkmark means implementation code is present; it does **not** mean every edge case or device workflow has passed QA.
+
+- [x] Main application shell with the three primary sections: Designer, Materials, and Estimate.
+- [x] Account authentication flow integration and sign-in/sign-out UI.
+- [x] Per-account saved-project API workflow, project list loading, save/delete/open, and timed autosave.
+- [x] Designer canvas with Select, Draw rectangle, Polygon, Circle, Semi-circle, Add, and Measure tools.
+- [x] Yard dimension inputs and whole-yard installation mode.
+- [x] Basic object creation for Pool, Garden bed, Rock area, Patio, Fence, and Retaining wall.
+- [x] Basic object selection, dragging, dimension/position editing, and removal.
+- [x] Turf-area union and exclusion-intersection calculations for the supported drawn shapes.
+- [x] Basic roll-layout generation with lane sampling, toward-house/sideways comparison, and cut grouping.
+- [x] Roll calculation constants and code path for 14.5-ft usable width, 100-ft maximum ordered length, and per-cut whole-foot rounding plus 2-ft allowance.
+- [x] Roll direction controls for toward house, away, left, and right.
+- [x] Undo/redo state snapshots for core Designer edits.
+- [x] Full-screen/expanded-view code path, browser fullscreen synchronization, and an exit control.
+- [x] Zoom controls and zoom persistence in saved project data; new-project reset and open-project restoration.
+- [x] Light/dark theme switch component.
+- [x] Basic turf product name/price input and simple material subtotal display.
+
+## Implemented only partially / not production-complete
+
+- [ ] Roll optimization is still approximate. The current UI/source explicitly describes lane sampling and conservative envelopes; roll joins are not verified installed seams, and unused 100-ft capacity is not a physical remnant inventory.
+- [ ] Obstacle/run planning is not yet proven production-exact for full-width blockers, partial-width obstacles, edge blockers, grain, and physically feasible multi-cut nesting.
+- [ ] Full-screen behavior, undo/redo, object manipulation, save/open/autosave, and zoom persistence need authenticated interactive regression testing.
+- [ ] Designer responsiveness and touch gestures need verified desktop, phone, and tablet Designer captures; previous captures landed on the login page.
+- [ ] Circle/semicircle calculations have code paths, but the reported historical omission must be regression-tested end to end before closing the defect.
+- [ ] Material UI is a basic single-turf input, not the approved reusable Material Price Library or multi-product pricing system.
+- [ ] Estimate UI is a placeholder summary, not the approved controlled estimator.
+
+## Not yet implemented in the inspected Floot source
+
+- [ ] Saved turf Material Price Library with search/select, project overrides, historical price snapshots, and custom project-only turf.
+- [ ] Full ancillary material pricing/quantity workflow (base, infill product/size and bags, nails boxes, barrier/mesh/geotextile, and related rules).
+- [ ] Putting Green + Fringe grouping, multiple putting-green products, holes/kits, and fringe production/pricing rules.
+- [ ] Rock Installation pricing library for rock beds, including separate internal base cost/sq. ft. and customer price/sq. ft.
+- [ ] Project-specific retaining-wall internal/base cost and separate customer price inputs. Retaining walls must not be saved in or selected from the Rock Installation library.
+- [ ] Rock Installation component inclusion slider, preserved excluded amount, component total, and customer-facing scope of work.
+- [ ] Approved project estimate architecture: main-yard, putting-green, and rock component prices; project labor amount; inclusion behavior; internal/customer price separation.
+- [ ] Customer proposal with project name, turf type, editable scope, overall project total, cash/check, credit-card option, and informational financing display.
+- [ ] Customer proposal privacy rules and financing-provider boundary.
+- [ ] Separate customer Design PDF and Production Recommendation PDF.
+- [ ] Production-exact 2D cutting diagrams, compatible remnant inventory, and verified seam/grain production plans.
+- [ ] Named revision snapshots, visual/numeric revision comparisons, restore, complete editable backup/import/export, project photos, and notes.
+- [ ] Commercial and miniature-golf project modes.
+
+## Verification evidence and limitations
+
+- [x] December 17 typecheck reported clean.
+- [x] December 17 default test suite reported 2 passing tests.
+- [ ] Hook-specific test result confirmed; the preserved result is inconclusive.
+- [ ] Authenticated end-to-end Designer workflow tested.
+- [ ] Desktop Designer screenshot inspected.
+- [ ] Phone-size Designer screenshot inspected.
+- [ ] Tablet-size Designer screenshot inspected.
+- [ ] Physical-device testing (not performed in the recorded session).
+- [ ] Full Floot source snapshot exported and synchronized to GitHub.
+- [ ] Formal residential release created.
+
+## Status policy
+
+- Use **[x]** only for implementation that is present in the inspected Floot source, or for a test that has an explicit recorded passing result.
+- Keep implementation and QA separate: code presence does not close a regression or acceptance test.
+- Keep planned features unchecked until they are actually implemented and inspected in Floot.
+- After each implementation batch, update this file, the Phase 1 backlog/roadmap, the changelog, and the source-sync record. Record the Floot version/checkpoint and Git SHA.
