@@ -105,3 +105,17 @@ TurfPlan Pro only displays financing information as a customer-facing payment op
 - Do not build lender/API integration, credit applications, credit-data collection, loan origination, financing approval, loan servicing, or financing payment processing into TurfPlan Pro.
 - Do not represent an in-app selection as an application, reservation, acceptance, approval, or commitment.
 - Clearly label monthly payments as estimates and show provider-required terms/disclosures once verified.
+
+
+## 9. Rock installation pricing library
+
+- Add Rock Installation pricing to the saved Material/Price Library, following the same general library workflow as turf.
+- Each saved rock installation pricing entry has two independent per-square-foot amounts:
+  - **Base cost per sq. ft.** — internal cost basis.
+  - **Customer price per sq. ft.** — selling price used by the estimator/customer proposal.
+- Allow users to create, name, save, search, and select rock installation pricing entries from the library.
+- Selecting a saved entry populates both values into the project estimator. Project-level edits/overrides must not silently change the saved library entry.
+- Use customer price per sq. ft. for customer estimate calculations. Keep base cost per sq. ft. internal for cost/margin analysis; never expose it in the customer-facing proposal.
+- Rock bed pricing can calculate from measured square footage multiplied by the selected customer price per sq. ft.
+- Retaining wall pricing remains a separate manually entered custom project amount because installer pricing varies with wall size, location, and project conditions; do not force retaining walls into the rock-bed per-square-foot library price.
+- The overall Rock Installation component retains its inclusion slider, editable component total, and project-specific scope of work. When excluded, its price remains saved but is omitted from the project total.
