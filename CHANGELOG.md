@@ -93,3 +93,11 @@
 - Customer offer selection is informational; applications, approval, agreements, and payment arrangements occur separately with the financing provider.
 - Explicitly excluded lender integrations, credit applications/data collection, loan origination, approval, servicing, and financing payment processing from app scope.
 - Updated main requirements and Floot verification checklist. Implementation remains unverified.
+
+
+## 2026-12-18 — Rock installation pricing library
+
+- Added a saved Rock Installation pricing library entry with separate internal base cost per square foot and customer price per square foot.
+- Documented rock-bed pricing by measured square footage and customer price, with retaining walls remaining custom project-priced.
+- Recorded library selection, project override isolation, inclusion slider, component scope of work, and customer-facing privacy requirements.
+- Documentation only; Floot implementation remains pending verification.
