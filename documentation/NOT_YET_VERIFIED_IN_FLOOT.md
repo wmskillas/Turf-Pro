@@ -152,3 +152,11 @@ The following requirements were recovered from earlier TurfPlan Pro design conve
 - [ ] Retaining wall remains separately custom-priced as a project amount.
 - [ ] Rock Installation inclusion slider, preserved excluded price, editable component amount, and project-specific scope of work function correctly.
 - [ ] Customer proposal identifies the component as “Rock Installation” and does not expose internal base cost.
+
+
+## 2026-12-18 — Retaining wall project-specific pricing correction
+
+- [ ] Retaining walls are not saved in or selectable from the Rock Installation pricing library.
+- [ ] Each project allows a custom internal/base retaining-wall cost amount and a separate customer-facing retaining-wall price amount.
+- [ ] Both retaining-wall amounts are independently editable per project and do not become reusable library entries.
+- [ ] Customer proposal uses the customer-facing retaining-wall amount only; internal/base cost remains private.
