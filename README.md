@@ -7,7 +7,7 @@ A professional artificial-turf installation planning, 2D design, roll-optimizati
 - **Development stage:** Residential Phase 1 stabilization.
 - **Floot project:** TurfPlan Pro — `93a32b17-0268-4173-928f-3e721ef49b14`.
 - **GitHub repository:** [wmskillas/Turf-Pro](https://github.com/wmskillas/Turf-Pro).
-- **Current code sync:** Pending. Floot's daily build-action quota was reached before a full source export could be completed. This repository currently documents the complete approved plan and known state; it is not yet a complete code backup.
+- **Current code sync:** Partial / pending. A December 18 audit inspected the current Floot file inventory and main Designer page and recorded implemented vs pending features in [Floot Implementation Status](documentation/FLOOT_IMPLEMENTATION_STATUS.md). A complete source export/sync is still pending; this repository is not yet a complete code backup.
 - **Formal release:** None. The first stable residential release will be created only after Phase 1 is finalized and verified, before commercial and miniature-golf development.
 
 ## Start here
@@ -15,6 +15,7 @@ A professional artificial-turf installation planning, 2D design, roll-optimizati
 - [Complete product requirements and design decisions](documentation/PRODUCT_REQUIREMENTS.md)
 - [Estimator, proposal, and payment presentation design](documentation/ESTIMATOR_PROPOSAL_AND_PAYMENT_DESIGN.md)
 - [Approved work not yet verified in Floot](documentation/NOT_YET_VERIFIED_IN_FLOOT.md)
+- [Floot implementation status and completed-item checklist](documentation/FLOOT_IMPLEMENTATION_STATUS.md)
 - [Phased roadmap and feature status](roadmap/ROADMAP.md)
 - [Phase 1 bug and stabilization backlog](roadmap/PHASE_1_BACKLOG.md)
 - [Development, collaboration, and sync workflow](documentation/DEVELOPMENT_WORKFLOW.md)
