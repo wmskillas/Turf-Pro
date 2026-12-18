@@ -154,11 +154,12 @@ Ancillary materials and estimator inputs:
 - Weed barrier, gopher mesh, and optional geotextile.
 - Automatically calculate appropriate coverage/quantities for barrier and mesh based on turf installation area excluding pools, patios, beds, and non-turf surfaces; account for coverage and waste, and derive roll count.
 - Geotextile is optional and may cover a user-defined portion.
-- The controlled Estimate tool must allow users to add **Base**, with quantity entered in **cubic yards**, and **Infill**, with quantity entered as a custom number of **bags**.
+- The controlled Estimate tool must allow users to add **Base**, with quantity entered in **cubic yards**, **Infill**, with quantity entered as a custom number of **bags**, and **Nails**, with quantity entered as a number of **boxes**.
 - Infill product choices: **EnviroFill**, **CleanFill**, **Silica Sand**, and **ZeoFill**.
 - For EnviroFill, CleanFill, and Silica Sand, provide sizing choices **16/30**, **12/20**, and **30/50**. Do not show these sizing choices for ZeoFill unless a product-specific sizing option is approved later.
-- Allow the user to enter the applicable unit cost and customer-facing price independently for Base and each infill selection. Calculate totals from the user-entered cubic yards or bag count and the corresponding prices; do not invent quantities, coverage rates, or prices.
-- Other materials may have manually entered quantities: tape, adhesive, nails/staples, edging/perimeter restraints, and drainage. Do not auto-calculate tape or adhesive quantities.
+- Allow the user to enter a price for Base, each infill product/size selection, and Nails. Use the relevant unit basis: price per cubic yard for Base, price per bag for Infill, and price per box for Nails. Calculate estimator totals from the user-entered quantity and price. Do not invent quantities, coverage rates, or prices; show “Price not included” when a price is missing.
+- Ancillary material prices are user-configurable estimator inputs and must be included in the estimate when supplied. Keep them distinct from turf purchase cost and turf customer selling price.
+- Other materials may have manually entered quantities: tape, adhesive, edging/perimeter restraints, and drainage. Do not auto-calculate tape or adhesive quantities.
 - The estimator may include an internal buffer cost. It must not be exposed to the customer as a line item called “Buffer”; customer-facing presentation must use legitimate applicable ancillary categories. The exact method for allocating/presenting this amount remains to be confirmed.
 - No wages, pay, payroll, labor rates, or other company-tool financial calculations.
 
