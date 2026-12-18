@@ -13,6 +13,7 @@ A professional artificial-turf installation planning, 2D design, roll-optimizati
 ## Start here
 
 - [Complete product requirements and design decisions](documentation/PRODUCT_REQUIREMENTS.md)
+- [Estimator, proposal, and payment presentation design](documentation/ESTIMATOR_PROPOSAL_AND_PAYMENT_DESIGN.md)
 - [Approved work not yet verified in Floot](documentation/NOT_YET_VERIFIED_IN_FLOOT.md)
 - [Phased roadmap and feature status](roadmap/ROADMAP.md)
 - [Phase 1 bug and stabilization backlog](roadmap/PHASE_1_BACKLOG.md)
