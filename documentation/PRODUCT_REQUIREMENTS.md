@@ -150,12 +150,16 @@ Turf price library:
 - If no price is entered, show exactly “Price not included”; never invent $0 or an assumed price. In production recommendation rows, show only prices that were actually entered; use “Price not included” for missing values and calculate partial subtotals only from known-priced items. Do not substitute zero or imply an item is free.
 - Earlier SGW product pricing integration was considered, but current preference is manual per-square-foot pricing for smoother operation and fewer background calls.
 
-Ancillary materials:
+Ancillary materials and estimator inputs:
 - Weed barrier, gopher mesh, and optional geotextile.
 - Automatically calculate appropriate coverage/quantities for barrier and mesh based on turf installation area excluding pools, patios, beds, and non-turf surfaces; account for coverage and waste, and derive roll count.
 - Geotextile is optional and may cover a user-defined portion.
-- Other materials can have manually entered quantities: tape, adhesive, nails/staples, infill, base, edging/perimeter restraints, drainage.
-- Do not auto-calculate tape or adhesive quantities.
+- The controlled Estimate tool must allow users to add **Base**, with quantity entered in **cubic yards**, and **Infill**, with quantity entered as a custom number of **bags**.
+- Infill product choices: **EnviroFill**, **CleanFill**, **Silica Sand**, and **ZeoFill**.
+- For EnviroFill, CleanFill, and Silica Sand, provide sizing choices **16/30**, **12/20**, and **30/50**. Do not show these sizing choices for ZeoFill unless a product-specific sizing option is approved later.
+- Allow the user to enter the applicable unit cost and customer-facing price independently for Base and each infill selection. Calculate totals from the user-entered cubic yards or bag count and the corresponding prices; do not invent quantities, coverage rates, or prices.
+- Other materials may have manually entered quantities: tape, adhesive, nails/staples, edging/perimeter restraints, and drainage. Do not auto-calculate tape or adhesive quantities.
+- The estimator may include an internal buffer cost. It must not be exposed to the customer as a line item called “Buffer”; customer-facing presentation must use legitimate applicable ancillary categories. The exact method for allocating/presenting this amount remains to be confirmed.
 - No wages, pay, payroll, labor rates, or other company-tool financial calculations.
 
 Installation complexity/pricing:
@@ -168,7 +172,10 @@ Installation complexity/pricing:
 
 ## 9. Estimates, production handoff, and PDFs
 
-- Automatic project pricing only, calculated from area, product prices, and configured materials/complexity. The user explicitly removed/rejected the custom manual estimate-builder workflow; do not reintroduce manual estimate charges or a build-your-own line-item estimate builder.
+- Retain the Estimate tool as a controlled estimator. It calculates customer-facing estimates from approved project inputs and user-configured material/ancillary pricing; it is not a purchasing/checkout system.
+- Separate internal material acquisition cost from customer-facing selling price. Turf must support a purchase cost per square foot for ordering/cost analysis and an independent customer selling price per square foot for estimating. The optimized ordered quantity informs purchase cost; installed quantity informs customer turf pricing unless a specific estimate rule is configured.
+- Permit an internal buffer cost in estimator calculations, but do not display “Buffer” as a customer-facing line item. Present any allocated amount under appropriate legitimate ancillary categories; allocation/presentation behavior requires confirmation before implementation.
+- Keep the estimator controlled and input-driven; do not introduce an unrestricted arbitrary line-item/custom-charge builder.
 - No purchasing/checkout.
 - Preferred labels: “Recommended Materials,” “Production Requirements,” “Production Handoff.” Avoid “Place Order” / “Purchase Materials.”
 - Two separate PDFs:
