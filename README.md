@@ -8,7 +8,7 @@ A professional artificial-turf installation planning, 2D design, roll-optimizati
 - **Active development environment:** Floot project formerly titled TurfPlan Pro — `93a32b17-0268-4173-928f-3e721ef49b14`.
 - **GitHub repository:** [wmskillas/Turf-Pro](https://github.com/wmskillas/Turf-Pro).
 - **Current code sync:** Partial / pending. The December 18 audit inspected the current Floot file inventory and main Designer page and recorded implemented vs pending features in [Floot Implementation Status](documentation/FLOOT_IMPLEMENTATION_STATUS.md). A complete source export/sync is still pending; this repository is not yet a complete code backup.
-- **Deployment:** Heroku is the previously approved planned host. Render is an alternative under consideration for free testing, not an approved replacement. No deployment has occurred.
+- **Deployment:** Hosting decision is currently open. The user has paused Heroku and wants to consider better options later. Render remains a possible free-testing candidate, not a selected provider. No deployment has occurred.
 - **Formal release:** None. The first stable residential release will be created only after Phase 1 is finalized and verified, before commercial and miniature-golf development.
 
 ## Start here
