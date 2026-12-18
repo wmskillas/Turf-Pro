@@ -65,3 +65,11 @@
 - Added infill product choices: EnviroFill, CleanFill, Silica Sand, and ZeoFill. EnviroFill, CleanFill, and Silica Sand offer 16/30, 12/20, and 30/50 sizing; ZeoFill has no sizing selector under the current requirement.
 - Preserved the guardrail against an unrestricted arbitrary line-item builder. An internal buffer may be included in the estimator but must not appear to the customer under a “Buffer” label; its customer-facing allocation/presentation is still awaiting clarification.
 - These are approved requirements, not claims that the Floot app has been updated or that the estimator is implemented.
+
+
+## 2026-12-18 — Ancillary estimator pricing and nails
+
+- Added user-entered ancillary pricing for Base (price per cubic yard), Infill (price per bag, by selected product/size), and Nails (price per box).
+- Added Nails to the ancillary estimator list with quantity entered as number of boxes.
+- Ancillary estimate totals use the entered quantity and applicable unit price; missing prices remain clearly marked “Price not included.”
+- These are requirements recorded in GitHub; Floot implementation has not yet been verified.
