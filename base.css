@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f7f8f4;
+  --foreground: #202a22;
+  --surface: #edf1e9;
+  --surface-foreground: #29372d;
+  --sidebar: #e8eee5;
+  --sidebar-foreground: #26362b;
+  --card: #fffefa;
+  --card-foreground: #202a22;
+  --popup: #fffefa;
+  --popup-foreground: #202a22;
+  --primary: #174c32;
+  --primary-foreground: #ffffff;
+  --secondary: #e6ece3;
+  --secondary-foreground: #294633;
+  --accent: #dcebdc;
+  --accent-foreground: #174c32;
+  --muted: #eff1ec;
+  --muted-foreground: #6d796f;
+  --success: #367c4c;
+  --success-foreground: #ffffff;
+  --error: #b64d43;
+  --error-foreground: #ffffff;
+  --warning: #a97732;
+  --warning-foreground: #ffffff;
+  --info: #477f83;
+  --info-foreground: #ffffff;
+  --info-hover: #3d7074;
+  --info-active: #315e62;
+  --border: #dce3d9;
+  --font-family-base: 'DM Sans', sans-serif;
+  --font-family-display: 'Newsreader', Georgia, serif;
+  --font-family-monospace: 'IBM Plex Mono', monospace;
+  --font-family-cursive: cursive;
+  --shadow: 0 1px 2px rgba(28, 49, 33, .04), 0 4px 14px rgba(28, 49, 33, .035);
+  --shadow-md: 0 8px 24px rgba(28, 49, 33, .08);
+  --shadow-lg: 0 18px 44px rgba(28, 49, 33, .13);
+  --shadow-focus: 0 0 0 3px rgba(44, 113, 68, .2);
+  --radius-sm: 7px;
+  --radius: 11px;
+  --radius-md: 15px;
+  --radius-lg: 21px;
+  --radius-full: 9999px;
+  --animation-duration-fast: 120ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 320ms;
+  --chart-color-1: #2c7045;
+  --chart-color-2: #83a77d;
+  --chart-color-3: #c0a16c;
+  --chart-color-4: #6c9690;
+  --chart-color-5: #aab9a1;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #151e18;
+  --foreground: #e9efe8;
+  --surface: #202c23;
+  --surface-foreground: #e4ece4;
+  --sidebar: #1a271e;
+  --sidebar-foreground: #e0e9df;
+  --card: #202b23;
+  --card-foreground: #e9efe8;
+  --popup: #29382d;
+  --popup-foreground: #e9efe8;
+  --primary: #82b18a;
+  --primary-foreground: #142219;
+  --secondary: #2c3c30;
+  --secondary-foreground: #dce9dc;
+  --accent: #2e4a36;
+  --accent-foreground: #b9d9bd;
+  --muted: #26332a;
+  --muted-foreground: #a0ada1;
+  --success: #80b58b;
+  --success-foreground: #142219;
+  --error: #e18c83;
+  --error-foreground: #291514;
+  --warning: #d6ae70;
+  --warning-foreground: #261d10;
+  --info: #83b1b4;
+  --info-foreground: #132426;
+  --info-hover: #98c1c3;
+  --info-active: #add0d1;
+  --border: #35463a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .2), 0 4px 14px rgba(0, 0, 0, .12);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .25);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, .36);
+  --shadow-focus: 0 0 0 3px rgba(130, 177, 138, .24);
+  --chart-color-1: #82b18a;
+  --chart-color-2: #a6c19f;
+  --chart-color-3: #d6ae70;
+  --chart-color-4: #83b1b4;
+  --chart-color-5: #c1cbb9;
+}
