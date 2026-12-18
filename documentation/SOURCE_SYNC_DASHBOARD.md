@@ -11,7 +11,9 @@ GitHub repository: https://github.com/wmskillas/Turf-Pro (main)
 
 **Application source mirrored GitHub → Floot: N/A — no deployable application source files currently exist in GitHub.**
 
-Five GitHub planning/quality documents have been copied into Floot's private development-only folder. Documentation does not count as application source synchronization.
+Eleven unique GitHub project-control documents have been copied into Floot's private development-only folder, including requirements, estimator/proposal design, implementation status, verification register, workflow, roadmap, Phase 1 backlog, changelog, README, pre-build check, and this dashboard. Documentation does not count as application source synchronization.
+
+Latest Floot documentation-sync checkpoint: `3905e75f-e6c9-4c95-ab41-352320b19aa3`. Hosting is currently undecided; Heroku paused by user.
 
 Hosting decision: Heroku paused by user on 2026-12-18; no provider selected. No deployment authorized.
 
