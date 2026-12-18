@@ -165,3 +165,15 @@
 - Re-ran Floot typecheck (clean) and tests: all 5 spec files passed, 0 failed (3 default specs plus 2 hook specs run explicitly).
 - Created Floot checkpoint `3905e75f-e6c9-4c95-ab41-352320b19aa3`.
 - No application behavior was changed in this documentation synchronization batch; application-source parity remains 0% Floot → GitHub and N/A GitHub → Floot until code files are synchronized and verified.
+
+
+## 2026-12-18 — Floot application source backed up to GitHub
+
+- Read the current Floot project source inventory at project version `1797629532360`.
+- Committed **146 of 146 inventoried runtime source files** to GitHub, preserving their original paths and file contents. This includes app pages and styles, shared component implementations and styles, authentication and project endpoints, backend helpers, and all project spec files.
+- Excluded seeded component showcase/demo files (`.example.tsx` and `.example.module.css`) from the runtime-source denominator; tracked the Floot dependency inventory separately in `documentation/FLOOT_DEPENDENCIES.json`.
+- Verified the GitHub recursive tree contains every one of the 146 inventoried source paths (no missing paths).
+- Added the dependency inventory as a reference only; it is not a standalone package manifest and does not establish runtime portability.
+- Updated the source-sync dashboard to report 100% Floot → GitHub and GitHub → Floot application-source path coverage for this 146-file set.
+- No app behavior was changed by this backup. No hosting provider was selected and no deployment was performed.
+- Important remaining work: audit Floot-specific auth/database/routing/runtime dependencies and establish an independently reproducible build before considering any external host.
