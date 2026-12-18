@@ -1,6 +1,6 @@
 # Phase 1 — Residential Stabilization Backlog
 
-This is the working bug/feature checklist for the active phase. Every item below is pending verification unless explicitly noted in the December 17 pre-build check.
+This is the working bug/feature and acceptance checklist for the active phase. The source-present implementation inventory is tracked separately in [Floot Implementation Status](../documentation/FLOOT_IMPLEMENTATION_STATUS.md). Keep acceptance/QA boxes unchecked until the corresponding behavior is verified; a source-level implementation checkmark does not close a test.
 
 ## P0 — Critical correctness and editor defects
 
