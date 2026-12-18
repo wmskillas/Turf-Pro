@@ -1,6 +1,6 @@
 # TurfPlan Pro — Approved Work Not Yet Verified in Floot
 
-**Purpose:** Preserve additions and decisions discussed/approved during the December 14–17, 2026 design and build sessions that are not confirmed as implemented in the current Floot project. This is a scope and verification register, not a claim that every item is absent from the app. Reconcile each item against the live Floot source after access resets. If a feature is already present, update its status with source/test evidence rather than duplicating it.
+**Purpose:** Preserve approved additions and decisions that are not yet verified as complete in Floot. A December 18 source audit has now identified several partial/implemented foundations; see [Floot Implementation Status](FLOOT_IMPLEMENTATION_STATUS.md) for checkmarked source-present items and remaining gaps. This register remains focused on acceptance and verification, not proof that a feature is absent merely because its full workflow is unfinished.
 
 ## Status rules
 
@@ -11,7 +11,7 @@
 
 ## Recent design/build additions to reconcile against Floot
 
-These items were discussed or worked on in the December 15–16 sessions. Some may already have partial implementations in Floot; the current source must be inspected after the daily action limit resets. Do not mark complete based on earlier assistant statements alone.
+These items were discussed or worked on in the December 15–16 sessions. The current source has now been inspected; partial code presence is recorded in the implementation status file. Keep these acceptance checks open until behavior and edge cases are verified.
 
 - [ ] **Toolbar actions:** verify Undo, Redo, Full Screen, and Options controls all work. The December 15 session recorded an implementation attempt for toolbar actions; full-screen remains a known nonfunctional control in the December 17 audit. Confirm each control against current source and interactive behavior.
 - [ ] **2D roll/cut layout:** verify the optimizer's progression to a true 2D layout using shelf/row packing where appropriate. Preserve each section's grain/fiber direction and user-selected roll direction; respect 14.5-ft usable width, 100-ft maximum, and per-cut whole-foot rounding plus 2-ft allowance. Earlier implementation was reported, but typecheck/verification was not conclusive.
