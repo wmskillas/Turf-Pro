@@ -17,6 +17,7 @@ A professional artificial-turf installation planning, 2D design, roll-optimizati
 - [Estimator, proposal, and payment presentation design](documentation/ESTIMATOR_PROPOSAL_AND_PAYMENT_DESIGN.md)
 - [Approved work not yet verified in Floot](documentation/NOT_YET_VERIFIED_IN_FLOOT.md)
 - [Floot implementation status and completed-item checklist](documentation/FLOOT_IMPLEMENTATION_STATUS.md)
+- [GitHub ↔ Floot source synchronization dashboard](documentation/SOURCE_SYNC_DASHBOARD.md)
 - [Phased roadmap and feature status](roadmap/ROADMAP.md)
 - [Phase 1 bug and stabilization backlog](roadmap/PHASE_1_BACKLOG.md)
 - [Development, collaboration, and sync workflow](documentation/DEVELOPMENT_WORKFLOW.md)
