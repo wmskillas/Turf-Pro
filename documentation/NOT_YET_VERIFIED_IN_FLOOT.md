@@ -119,3 +119,17 @@ The following requirements were recovered from earlier TurfPlan Pro design conve
 - [ ] Production Recommendation Form: group by turf name/type, number each roll, show quantity, 14.5-ft usable width, length, area, and entered price; default unnamed groups to “Putting Green Turf” or “Yard Turf.”
 - [ ] Exact missing-price treatment: **“Price not included”** (this supersedes the earlier draft wording “N/A — Pricing not entered”); show only known-priced subtotals/partial totals and never treat missing price as zero/free.
 - [ ] Putting Green + Fringe checkbox reclassifies without changing/deleting geometry; selected/unselected states move area between special-install and Yard Turf classification without double-counting and trigger recalculation of quantities, pricing, totals, roll recommendations, and production PDF.
+
+
+## 2026-12-18 — Estimator, proposal, and payment features awaiting Floot verification
+
+- [ ] Separate internal turf purchase cost from user-entered customer turf price; use customer prices for proposal calculations.
+- [ ] User-entered customer prices for ancillary products and a custom project-level labor amount.
+- [ ] Editable main-yard and optional putting-green project prices; inline editing; inclusion slider; excluded putting-green amount persists and is restored when re-included.
+- [ ] Editable project Scope of Work, project name, turf type, and putting-green inclusion appear correctly in customer proposal.
+- [ ] Customer proposal defaults to project details and one overall total rather than a receipt-style itemized material-price list.
+- [ ] Cash/check total, configurable/provisional credit-card adjustment (currently 3%, not confirmed), and financing totals calculate correctly.
+- [ ] Financing offers show monthly payments and allow customer-side switching: 12 months at 0%, 5 years at 7.99%, 10 years at 8.99%; verify lender terms/disclosures before production.
+- [ ] Customer view does not expose supplier purchase costs, internal buffer, margin, or profit.
+- [ ] Payment UI follows approved visual direction: green cash/check panel with white inset price box; blue credit-card section; distinct lavender/purple financing panel.
+- [ ] Margin control proposed at 15%–40%; calculation base still requires confirmation and must avoid double-counting margin on already customer-priced materials.
