@@ -4,10 +4,10 @@
 
 ## Source audited
 
-- Floot project: **TurfPlan Pro**
+- Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version reported by file inventory: `1797524024405`
+- Floot project version at initial source audit: `1797524024405`; documentation sync completed at version `1797629329561`
 - Latest visible Floot checkpoint: **Stabilized roll ordering and canvas editing** (2026-12-17 16:13 UTC)
 - GitHub branch: `main`
 - Audit date: 2026-12-18
