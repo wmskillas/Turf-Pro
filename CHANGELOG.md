@@ -149,3 +149,10 @@
 - Added a bidirectional source-parity dashboard in GitHub and Floot. It counts only verified application-source counterparts, not documentation.
 - Baseline: **Floot → GitHub application source parity is 0%** because none of the inspected Floot app source files have been mirrored. **GitHub → Floot is N/A** because GitHub currently has no deployable app source files. Five documentation files are synced separately and do not inflate the code percentage.
 - Next work order: inventory and export complete Floot source, reconcile runtime/backend dependencies, sync code and tests to GitHub, verify hashes, then update parity and test evidence. No deployment was performed.
+
+
+## 2026-12-18 — Hosting decision paused
+
+- User asked to pause the Heroku decision and defer hosting-provider selection while better options are considered.
+- Updated the development workflow, README, and source-sync dashboard to remove Heroku as the currently selected/approved deployment direction.
+- No hosting configuration, deployment, database provisioning, or password-gate implementation was performed. GitHub remains the source of truth; any future provider will require an explicit decision before deployment.
