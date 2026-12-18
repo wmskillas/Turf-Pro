@@ -177,3 +177,5 @@
 - Updated the source-sync dashboard to report 100% Floot → GitHub and GitHub → Floot application-source path coverage for this 146-file set.
 - No app behavior was changed by this backup. No hosting provider was selected and no deployment was performed.
 - Important remaining work: audit Floot-specific auth/database/routing/runtime dependencies and establish an independently reproducible build before considering any external host.
+
+- Updated the README to reflect the verified 146-file source backup and clarify that source completeness does not yet establish external deployment portability.
