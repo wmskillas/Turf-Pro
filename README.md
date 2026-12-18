@@ -1,13 +1,14 @@
-# TurfPlan Pro
+# TurfPro Planner
 
-A professional artificial-turf installation planning, 2D design, roll-optimization, materials, and estimating application. The active application is developed in Floot; this repository is its requirements, decision, change-history, and version-control home.
+A professional artificial-turf installation planning, 2D design, roll-optimization, materials, and estimating application. **TurfPro Planner** is the current project name; **TurfPlan Pro** is the former working name used in earlier project records.
 
 ## Current project status
 
 - **Development stage:** Residential Phase 1 stabilization.
-- **Floot project:** TurfPlan Pro — `93a32b17-0268-4173-928f-3e721ef49b14`.
+- **Active development environment:** Floot project formerly titled TurfPlan Pro — `93a32b17-0268-4173-928f-3e721ef49b14`.
 - **GitHub repository:** [wmskillas/Turf-Pro](https://github.com/wmskillas/Turf-Pro).
-- **Current code sync:** Partial / pending. A December 18 audit inspected the current Floot file inventory and main Designer page and recorded implemented vs pending features in [Floot Implementation Status](documentation/FLOOT_IMPLEMENTATION_STATUS.md). A complete source export/sync is still pending; this repository is not yet a complete code backup.
+- **Current code sync:** Partial / pending. The December 18 audit inspected the current Floot file inventory and main Designer page and recorded implemented vs pending features in [Floot Implementation Status](documentation/FLOOT_IMPLEMENTATION_STATUS.md). A complete source export/sync is still pending; this repository is not yet a complete code backup.
+- **Deployment:** Heroku is the previously approved planned host. Render is an alternative under consideration for free testing, not an approved replacement. No deployment has occurred.
 - **Formal release:** None. The first stable residential release will be created only after Phase 1 is finalized and verified, before commercial and miniature-golf development.
 
 ## Start here
@@ -28,4 +29,4 @@ Before every implementation batch, inspect both Floot and GitHub for work by oth
 
 ## Product boundary
 
-TurfPlan Pro is a design, estimating, and production-handoff tool. It does not place material orders or perform checkout. Use terms such as “Recommended Materials,” “Production Requirements,” and “Production Handoff.”
+TurfPro Planner is a design, estimating, and production-handoff tool. It does not place material orders or perform checkout. Use terms such as “Recommended Materials,” “Production Requirements,” and “Production Handoff.”
