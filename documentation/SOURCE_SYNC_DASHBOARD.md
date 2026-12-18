@@ -7,31 +7,29 @@ GitHub repository: https://github.com/wmskillas/Turf-Pro (main)
 
 ## Current source parity
 
-**Application source mirrored Floot → GitHub: 0% (0 of inspected Floot application source files).**
+**Floot → GitHub application source path coverage: 100% (146 of 146 inventoried runtime source files committed).**
 
-**Application source mirrored GitHub → Floot: N/A — no deployable application source files currently exist in GitHub.**
+**GitHub → Floot application source path coverage: 100% (146 of 146 committed application source files correspond to Floot paths).**
 
-Eleven unique GitHub project-control documents have been copied into Floot's private development-only folder, including requirements, estimator/proposal design, implementation status, verification register, workflow, roadmap, Phase 1 backlog, changelog, README, pre-build check, and this dashboard. Documentation does not count as application source synchronization.
+The 146-file source set includes the app pages and styles, shared components and styles, authentication and project endpoints, backend helpers, and all six project spec files. Source files were read from Floot and written as Git blobs while preserving their original paths and contents. The recursive GitHub tree was then checked: no inventoried source paths were missing.
 
-Latest Floot documentation-sync checkpoint: `3905e75f-e6c9-4c95-ab41-352320b19aa3`. Hosting is currently undecided; Heroku paused by user.
+The seeded component showcase files ending in `.example.tsx` or `.example.module.css` are intentionally excluded from the runtime application-source denominator. Floot's private `static/__dev/` project-control files are tracked separately as documentation, not app source. The Floot dependency inventory is captured in `documentation/FLOOT_DEPENDENCIES.json`; it is not a standalone package manifest.
 
-Hosting decision: Heroku paused by user on 2026-12-18; no provider selected. No deployment authorized.
+**This is source backup/path coverage, not deployment portability.** Floot-specific auth, database, routing, storage, and runtime services still need an explicit portability audit before the app can be built or deployed outside Floot.
 
-Floot documentation-sync checkpoint: `bde4edda-70cb-403a-b5ed-42ccc1aa2266` (project version `1797629360866`). Typecheck was clean. Three default spec files passed, and both hook specs passed when run explicitly (5 total passed, 0 failed).
+## Latest source backup
 
-## Evidence
+- Latest application-source commit: `8279745c6b664aa5ab4a4ecffcd323882c413d0d`
+- Latest dependency-inventory commit: `c85c345bd7ce3d44e734abad395fd72821db0963`
+- Floot project version read: `1797629532360`
+- Floot source SHA-256 values were supplied by the Floot file reader; each file's contents were passed directly to GitHub blob creation, preserving source text.
+- GitHub recursive tree verification: 146/146 inventoried source paths present; no missing paths.
 
-- Floot inventory inspected at project version 1797524024405 before documentation uploads.
-- Floot application source includes pages/_index.tsx, pages/login.tsx, components, authentication/project endpoints, helpers, and specs.
-- GitHub main tree contains documentation and project planning but no application React/TypeScript source, backend endpoints, dependency manifest, or deploy configuration.
-- Five documents copied to Floot:
-  - static/__dev/implementation-status.md
-  - static/__dev/approved-work-not-yet-verified.md
-  - static/__dev/development-workflow.md
-  - static/__dev/roadmap.md
-  - static/__dev/phase-1-backlog.md
-- Floot project title changed to TurfPro Planner.
-- These copies are not a complete code export, source backup, or deployment-ready synchronization.
+## Documentation synchronization
+
+Eleven unique project-control documents have been copied into Floot's private development-only folder, including requirements, estimator/proposal design, implementation status, verification register, workflow, roadmap, Phase 1 backlog, changelog, README, pre-build check, and this dashboard. Documentation does not count as application source synchronization.
+
+Latest Floot documentation-sync checkpoint: `3905e75f-e6c9-4c95-ab41-352320b19aa3`. Hosting is currently undecided; Heroku paused by user. No deployment is authorized.
 
 ## Calculation rules
 
@@ -44,15 +42,16 @@ Floot documentation-sync checkpoint: `bde4edda-70cb-403a-b5ed-42ccc1aa2266` (pro
 
 ## Next source-sync order
 
-1. Export/read and inventory complete Floot application source, dependencies, configuration, assets, auth, database schema, and tests.
-2. Create GitHub application source tree, preserving imports and comments; audit Floot-only runtime dependencies before claiming portability.
-3. Verify copied files by path and content/hash; update both direction percentages.
-4. Run typecheck/tests in Floot and repository checks; record exact outcomes.
-5. Reconcile portability changes required for Heroku/Render. Do not deploy a placeholder or assume Floot backend APIs work unchanged elsewhere.
+1. Audit Floot-specific runtime dependencies and determine what must be adapted for a portable Node/Postgres app.
+2. Add a reproducible package manifest/build/test configuration only after confirming the correct external runtime and versions; do not invent a deployable setup from Floot's dependency inventory.
+3. Verify database migrations/schema, auth/session behavior, project persistence, and environment-variable requirements outside Floot.
+4. Add CI checks and compare behavior across Floot and any future portable build.
+5. Keep hosting undecided until the user selects a provider. Do not deploy without explicit authorization.
 
 ## Current limitations
 
-- No complete Floot source export has been committed to GitHub.
+- The full inventoried runtime source tree is now backed up in GitHub; this does not mean it is ready to deploy independently.
+- Floot-specific runtime services and managed resources are not automatically portable.
 - No Heroku or Render deployment has been created.
 - Do not copy database contents, environment secrets, or credentials into GitHub.
 - Floot private development documentation is not part of the published app.
