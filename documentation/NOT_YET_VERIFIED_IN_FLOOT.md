@@ -133,3 +133,11 @@ The following requirements were recovered from earlier TurfPlan Pro design conve
 - [ ] Customer view does not expose supplier purchase costs, internal buffer, margin, or profit.
 - [ ] Payment UI follows approved visual direction: green cash/check panel with white inset price box; blue credit-card section; distinct lavender/purple financing panel.
 - [ ] Margin control proposed at 15%–40%; calculation base still requires confirmation and must avoid double-counting margin on already customer-priced materials.
+
+
+## 2026-12-18 — Financing is display-only; external provider handles financing
+
+- [ ] Verify financing offers are informational display only: 12-month 0%, 5-year 7.99%, and 10-year 8.99%, with estimated monthly payments and terms.
+- [ ] Customer may switch/highlight offers to review details, but no application or financing transaction occurs in TurfPlan Pro.
+- [ ] No lender/API integration, credit application/data collection, loan origination, approval, servicing, or financing payment processing.
+- [ ] Customer-facing language clearly states financing must be applied for and arranged separately with the provider, subject to provider terms/approval.
