@@ -1,9 +1,11 @@
 # TurfPlan Pro — Phased Roadmap and Status
 
-Status key: **Active** = current focus; **Planned** = approved, not yet started; **Deferred** = explicitly postponed; **Blocked** = cannot proceed until dependency/access is available. This roadmap captures the intended sequence, not a claim that features are implemented.
+Status key: **Active** = current focus; **Planned** = approved, not yet started; **Deferred** = explicitly postponed; **Blocked** = cannot proceed until dependency/access is available. A [Floot implementation audit](../documentation/FLOOT_IMPLEMENTATION_STATUS.md) records source-present features with checkmarks and separates implementation from QA. Checkmarks in that audit do not imply release readiness.
 
 ## Phase 1 — Residential foundation stabilization
-**Status: Active**
+**Status: Active — partial implementation in Floot; QA and critical fixes remain**
+
+The December 18 source audit confirms a working Designer foundation, basic shape/object editing, preliminary area/roll calculations, account-backed project save/open, and several editing controls. See the [Floot implementation checklist](../documentation/FLOOT_IMPLEMENTATION_STATUS.md) for the source-backed checkmarks. These are not Phase 1 exit approvals.
 
 Stabilize existing residential project before adding major new modules:
 - Residential geometry and shape support (rectangles, freeform/polygons, circles, semicircles).
