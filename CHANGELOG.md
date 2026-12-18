@@ -85,3 +85,11 @@
 - Added custom project-level labor amount and preserved the distinction between internal purchase costs and user-entered customer prices.
 - Margin control (proposed 15%–40%) and its calculation base remain to be confirmed; do not apply margin twice to materials already priced for the customer.
 - These are documented design requirements only. Floot implementation and lender/payment-term verification remain pending.
+
+
+## 2026-12-18 — Financing is informational and arranged externally
+
+- Clarified that TurfPlan Pro only displays financing offers, terms, and estimated monthly payments.
+- Customer offer selection is informational; applications, approval, agreements, and payment arrangements occur separately with the financing provider.
+- Explicitly excluded lender integrations, credit applications/data collection, loan origination, approval, servicing, and financing payment processing from app scope.
+- Updated main requirements and Floot verification checklist. Implementation remains unverified.
