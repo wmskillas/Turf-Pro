@@ -13,6 +13,8 @@ GitHub repository: https://github.com/wmskillas/Turf-Pro (main)
 
 Five GitHub planning/quality documents have been copied into Floot's private development-only folder. Documentation does not count as application source synchronization.
 
+Floot documentation-sync checkpoint: `bde4edda-70cb-403a-b5ed-42ccc1aa2266` (project version `1797629360866`). Typecheck was clean. Three default spec files passed, and both hook specs passed when run explicitly (5 total passed, 0 failed).
+
 ## Evidence
 
 - Floot inventory inspected at project version 1797524024405 before documentation uploads.
