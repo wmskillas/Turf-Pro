@@ -18,7 +18,8 @@
 - Work in small, testable increments.
 - Group approximately 2–3 meaningful recommendations/additions into a GitHub sync; sync critical bug fixes or explicit user requests sooner.
 - Sync current source from Floot, not a hand-recreated approximation.
-- Update documentation, changelog, tests, backlog, and checkpoint references in the same batch.
+- Record each meaningful implementation or documentation batch in `CHANGELOG.md`, including what changed, why, affected areas, GitHub commit, Floot checkpoint/version when available, exact tests, and anything still unverified.
+- The changelog is the single ongoing development-update log. Do not maintain percentage-completion dashboards, source-parity percentages, or duplicate progress checklists.
 - Clearly label features as implemented, in progress, planned, deferred, blocked, or known defect.
 - Record exact test outcomes and limitations. Do not describe viewport emulation as physical-device testing.
 
@@ -39,17 +40,13 @@
 - Create the residential baseline before beginning commercial and miniature-golf implementation.
 - Keep general commercial and miniature-golf work as separately identifiable milestones/branches or commits.
 
-## Current sync limitation
-
-Floot daily build-action quota was reached during the December 17, 2026 session. Floot reads/exports are blocked until the quota resets. Requirements and planning documents can be committed from the preserved project discussion; source files must wait for a verified fresh Floot export.
-
 ## TurfPro Planner GitHub and hosting workflow
 
 - **Project name:** Use **TurfPro Planner** consistently for the application, development environment, documentation, and deployment identity. Preserve historical references to the former working name where needed to explain prior decisions.
 - **GitHub is the source of truth:** All application code, configuration (excluding secrets), tests, documentation, and change history must be committed to the repository. A deployment is not a substitute for a GitHub commit.
 - **Hosting decision is open:** The user has paused the Heroku decision. Do not configure or deploy to Heroku for now. Evaluate better alternatives later, including free/low-cost full-stack hosts, with current pricing, resource limits, persistence, and operational tradeoffs.
 - **No automatic host deployment:** A GitHub push is not permission to deploy anywhere. Ask before deploying to any hosting provider once a provider has been selected.
-- **Change documentation:** For each meaningful code change, update the changelog with what changed, why it changed, affected requirements/features, and the relevant commit. Keep implementation status and testing evidence current.
+- **Change documentation:** For each meaningful code change, update `CHANGELOG.md` with what changed, why it changed, affected requirements/features, the relevant commit, exact test outcomes, and remaining verification. The changelog is the single ongoing progress record; do not maintain percentage-completion dashboards or duplicate progress trackers.
 - **Code comments:** Add concise, useful comments for non-obvious algorithms, business rules, geometry/roll constraints, data transformations, and significant decisions. Comments should explain intent and rationale, not restate obvious syntax.
 - **Verification:** Record exact tests and outcomes, including failures and unverified areas. Never claim a feature works solely because source code exists.
 - **Private preview access:** Any future shared development deployment is intended to be access-restricted. Decide the hosting and access-control approach before deployment. Protect backend/API routes and data as well as the visible page; do not rely on a front-end-only password screen.
@@ -67,10 +64,10 @@ Floot daily build-action quota was reached during the December 17, 2026 session.
 
 ## Resume-work review checkpoint
 
-At the start of the next TurfPro Planner work session, before implementing new features or declaring progress complete:
+At the start of the next TurfPro Planner work session, before implementing new features:
 
 1. Review documentation/FLOOT_IMPLEMENTATION_STATUS.md, especially **Implemented only partially / not production-complete**, **Not yet implemented**, and **Verification evidence and limitations**.
 2. Review documentation/NOT_YET_VERIFIED_IN_FLOOT.md and the active Phase 1 backlog. Prioritize items previously identified as approximate, incomplete, risky, or requiring more development/behavioral QA.
 3. Reconfirm the known Phase 1 defects and acceptance checks, including production-exact roll/obstacle planning, full-screen editing, circle/semicircle calculations, authenticated project persistence, and responsive/touch behavior.
 4. Reconcile the current Floot project and GitHub state before making changes. Do not infer completion from source presence.
-5. Keep a clear record of what is implemented, what still needs development, what was tested, and what remains unverified.
+5. Record the work batch and verification results in `CHANGELOG.md`.
