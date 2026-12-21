@@ -16,7 +16,7 @@ Stabilize existing residential project before adding major new modules:
 - Undo/redo, project persistence, save/open/autosave and restoration.
 - Regression tests and verified desktop/phone/tablet Designer previews.
 
-Urgent known defects: full-screen button nonfunctional; custom turf circles/semicircles reportedly omitted from area and roll calculations. Existing obstacle/run logic is an intermediate approach and is not yet a production-exact optimizer.
+Urgent known defects: the full-screen control has received a code repair (dedicated toolbar entry/exit, native fullscreen plus CSS fallback, Escape exit, and scroll lock); authenticated interactive verification is still pending. Custom turf circles/semicircles have calculation code paths but still need regression coverage. Existing obstacle/run logic is an intermediate approach and is not yet a production-exact optimizer.
 
 ## Phase 2 — Materials and pricing
 **Status: Planned; wait for Phase 1**
