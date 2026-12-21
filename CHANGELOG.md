@@ -179,3 +179,15 @@
 - Important remaining work: audit Floot-specific auth/database/routing/runtime dependencies and establish an independently reproducible build before considering any external host.
 
 - Updated the README to reflect the verified 146-file source backup and clarify that source completeness does not yet establish external deployment portability.
+
+
+## 2026-12-21 — Phase 1 full-screen editor repair
+
+- Added a dedicated, always-visible Enter/Exit Full Screen toolbar control; kept the separate Fit to View action distinct.
+- Hardened full-screen behavior: use native browser fullscreen when available and a fixed CSS-expanded editor when native fullscreen is unavailable or denied.
+- Added Escape-key exit for the CSS fallback and page-scroll locking while expanded.
+- Preserved the existing editor DOM and React state during expansion so drawing, selection, and zoom are not reset by entering or leaving the mode.
+- Added code comments explaining the fallback state and why fullscreen-change events must not collapse it.
+- Floot typecheck: clean. Default tests: 3 passed. Explicit hook tests: 2 passed. Total: 5 passed, 0 failed.
+- Authenticated interactive entry/exit and device-specific Designer verification remain open; the hosted browser did not have the app user's sign-in session, so no successful interaction test is claimed.
+- Floot source version: `1797874120827`. GitHub source commit: `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`.
