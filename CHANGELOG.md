@@ -210,3 +210,12 @@
 - Removed dashboard links from the README and removed the dashboard file; removed the duplicate dashboard copy from Floot's private development folder.
 - Kept application source, product requirements, roadmap, and Phase 1 backlog. These remain scope/reference documents, not percentage-completion trackers.
 - No application behavior or source code was changed in this documentation cleanup.
+
+## 2026-12-21 — Reset canvas visibility for new projects
+
+- Fixed `startNewProject` in `pages/_index.tsx` to reset turf visibility and grid visibility to their standard defaults when creating a blank project.
+- Why: these view toggles are project state; carrying them from the previous plan made a new project inherit a potentially hidden turf or grid canvas.
+- Added an inline code comment documenting the reset and its purpose.
+- Floot typecheck: clean. Standard tests: 4 passed. Explicit hook tests: 2 passed. Total: 6 passed, 0 failed.
+- Save/open and full new-project workflow acceptance remain open pending interactive verification.
+- Floot source version: `1797874654489`. GitHub source commit: `2ac000a8a1ec75dceed09a52c85abdd1389f1086`.
