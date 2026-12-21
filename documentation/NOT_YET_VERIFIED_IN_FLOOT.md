@@ -24,7 +24,7 @@ These items were discussed or worked on in the December 15–16 sessions. The cu
 
 - [ ] Full-screen editing: real expanded mode; all drawing/editing tools remain usable; clear exit control; preserve drawing, zoom, and selection entering/exiting; verify Designer on desktop and phone/tablet previews. Physical-device testing must be reported separately.
 - [ ] Custom turf areas: circles and semicircles must contribute to installed sqft, material assignments, roll direction/count/length, exclusions, orientation, combined layouts, and production diagrams.
-- [ ] Save/open/autosave: persist and restore drawing, zoom, selection as appropriate, project state, and calculated values; verify new-project reset and reopening.
+- [ ] Save/open/autosave: persist and restore drawing, zoom, selection as appropriate, project state, and calculated values; verify new-project reset and reopening. Source fix added 2026-12-21 to reset turf/grid visibility when starting a new project; interactive acceptance remains open.
 - [ ] Undo/redo: verify geometry, object edits, numeric edits, zoom-related dirty state, and restoration behavior.
 - [ ] Dynamic edge snapping: snap toward relevant boundaries when appropriate, release naturally, avoid slivers, and never force partially-outside objects fully inside.
 - [ ] Object identity labels: overlapping objects must retain readable identity through labels/callouts/leader lines; selected-object type must be obvious.
