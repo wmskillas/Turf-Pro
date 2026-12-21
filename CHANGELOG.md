@@ -219,3 +219,10 @@
 - Floot typecheck: clean. Standard tests: 4 passed. Explicit hook tests: 2 passed. Total: 6 passed, 0 failed.
 - Save/open and full new-project workflow acceptance remain open pending interactive verification.
 - Floot source version: `1797874654489`. GitHub source commit: `2ac000a8a1ec75dceed09a52c85abdd1389f1086`.
+## 2026-12-21 — Approved dependency-aware build order
+
+- Reorganized the detailed residential build sequence to reduce rework and respect feature dependencies while retaining the existing milestone roadmap.
+- Approved order: (1) core stability and project data architecture, (2) residential geometry/Designer, (3) physically feasible roll and production engine, (4) materials/pricing foundation, (5) installation classification and controlled estimating, (6) production PDFs and customer proposal, (7) revision history/comparison/portability, (8) residential acceptance testing and release, (9) general commercial, (10) miniature golf, and (11) final cross-product performance/regression testing.
+- Establish zone, geometry, product-assignment, historical-price-snapshot, production-output, and revision-snapshot data structures early. Require reliable geometry and production quantities before completing estimator calculations; build full user-facing material libraries after the quantity foundation.
+- Keep putting-green/fringe physical production rules with the production engine; complete proposal/PDF workflows after their production and estimate dependencies. Preserve residential release gating before commercial and miniature-golf work.
+- Updated `roadmap/ROADMAP.md` and `documentation/DEVELOPMENT_WORKFLOW.md` to make this the active build-order reference. Documentation/planning only: no application code, Floot state, checkpoint, or tests changed or run.
