@@ -7,12 +7,12 @@
 - Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version at this update: `1797874120827`
+- Floot project version at this update: `1797874297988`
 - Latest visible Floot checkpoint: **Stabilized roll ordering and canvas editing** (2026-12-17 16:13 UTC)
 - GitHub branch: `main`
 - Audit date: 2026-12-21
 
-A current Floot source inventory and the main Designer page were inspected. The inventoried runtime source set is backed up in GitHub: 146 of 146 source paths are present. The current main editor update is included in commit `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`. This is a source backup, not an independently deployable build or published/released app.
+A current Floot source inventory and the main Designer page were inspected. The inventoried runtime source set is backed up in GitHub: 148 of 148 source paths are present. The current geometry helper, tests, and Designer integration are included in commit `48bfcd896c74dd6fa810fc7162842037add23760`. This is a source backup, not an independently deployable build or published/released app.
 
 ## Implemented in Floot source
 
@@ -41,7 +41,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [ ] Obstacle/run planning is not yet proven production-exact for full-width blockers, partial-width obstacles, edge blockers, grain, and physically feasible multi-cut nesting.
 - [ ] Full-screen behavior, undo/redo, object manipulation, save/open/autosave, and zoom persistence need authenticated interactive regression testing.
 - [ ] Designer responsiveness and touch gestures need verified desktop, phone, and tablet Designer captures; previous captures landed on the login page.
-- [ ] Circle/semicircle calculations have code paths, but the reported historical omission must be regression-tested end to end before closing the defect.
+- [ ] Circle/semicircle calculations now have automated helper-level regression coverage (circle area, semicircle area, overlapping turf union, exclusion intersection, whole-yard mode, and empty-plan behavior). Interactive drawing-to-installed-area/roll integration still needs authenticated browser verification.
 - [ ] Material UI is a basic single-turf input, not the approved reusable Material Price Library or multi-product pricing system.
 - [ ] Estimate UI is a placeholder summary, not the approved controlled estimator.
 
@@ -64,15 +64,16 @@ The following have corresponding code in the inspected Floot project. A checkmar
 ## Verification evidence and limitations
 
 - [x] December 21 Floot typecheck reported clean after the full-screen repair.
-- [x] December 21 default test suite: 3 spec files passed, 0 failed.
+- [x] December 21 default test suite: 4 spec files passed, 0 failed, including new planGeometry regression coverage.
 - [x] December 21 explicit hook tests: 2 spec files passed, 0 failed.
+- [x] Six spec files total passed, 0 failed.
 - [ ] Authenticated interactive full-screen entry/exit and state-preservation test. Hosted browser lacked the app user's sign-in session; no interactive pass is claimed.
 - [ ] Authenticated end-to-end Designer workflow tested.
 - [ ] Desktop Designer screenshot inspected.
 - [ ] Phone-size Designer screenshot inspected.
 - [ ] Tablet-size Designer screenshot inspected.
 - [ ] Physical-device testing (not performed in the recorded session).
-- [x] Inventoried Floot runtime source paths backed up to GitHub (146/146 paths); latest editor repair included in commit `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`.
+- [x] Inventoried Floot runtime source paths backed up to GitHub (148/148 paths); latest geometry helper, regression tests, and Designer integration included in commit `48bfcd896c74dd6fa810fc7162842037add23760`.
 - [ ] Formal residential release created.
 
 ## Status policy
