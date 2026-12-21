@@ -5,7 +5,7 @@ This is the working bug/feature and acceptance checklist for the active phase. T
 ## P0 — Critical correctness and editor defects
 
 - [ ] Reproduce and fix custom turf area calculation defect: circles and semicircles must count toward installed sqft and roll calculations.
-- [ ] Fix nonfunctional full-screen control: true expanded editing mode; controls remain usable; clear exit; preserve drawing state, zoom, and selection.
+- [ ] Verify the repaired full-screen control: true expanded editing mode; controls remain usable; clear exit; preserve drawing state, zoom, and selection. Code repair committed 2026-12-21: dedicated toolbar entry/exit, native fullscreen plus CSS fallback, Escape exit, and scroll lock. Keep acceptance open until authenticated interactive verification.
 - [ ] Validate project save/open/autosave and restoration after recent zoom persistence changes.
 - [ ] Validate geometry-based production layout; current obstacle/run logic is an intermediate approach, not production-exact.
 
