@@ -7,12 +7,12 @@
 - Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version at initial source audit: `1797524024405`; documentation sync completed at version `1797629329561`
+- Floot project version at this update: `1797874120827`
 - Latest visible Floot checkpoint: **Stabilized roll ordering and canvas editing** (2026-12-17 16:13 UTC)
 - GitHub branch: `main`
-- Audit date: 2026-12-18
+- Audit date: 2026-12-21
 
-A current Floot source inventory and the main Designer page were inspected. The source is **not yet fully mirrored into GitHub**. Do not treat this document as a complete source backup or a published/released app.
+A current Floot source inventory and the main Designer page were inspected. The inventoried runtime source set is backed up in GitHub: 146 of 146 source paths are present. The current main editor update is included in commit `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`. This is a source backup, not an independently deployable build or published/released app.
 
 ## Implemented in Floot source
 
@@ -30,7 +30,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [x] Roll calculation constants and code path for 14.5-ft usable width, 100-ft maximum ordered length, and per-cut whole-foot rounding plus 2-ft allowance.
 - [x] Roll direction controls for toward house, away, left, and right.
 - [x] Undo/redo state snapshots for core Designer edits.
-- [x] Full-screen/expanded-view code path, browser fullscreen synchronization, and an exit control.
+- [x] Full-screen/expanded-view code path with native fullscreen and CSS fallback, browser fullscreen synchronization, dedicated toolbar entry/exit control, Escape exit for fallback, and scroll locking. Interactive acceptance QA remains open.
 - [x] Zoom controls and zoom persistence in saved project data; new-project reset and open-project restoration.
 - [x] Light/dark theme switch component.
 - [x] Basic turf product name/price input and simple material subtotal display.
@@ -63,15 +63,16 @@ The following have corresponding code in the inspected Floot project. A checkmar
 
 ## Verification evidence and limitations
 
-- [x] December 17 typecheck reported clean.
-- [x] December 17 default test suite reported 2 passing tests.
-- [ ] Hook-specific test result confirmed; the preserved result is inconclusive.
+- [x] December 21 Floot typecheck reported clean after the full-screen repair.
+- [x] December 21 default test suite: 3 spec files passed, 0 failed.
+- [x] December 21 explicit hook tests: 2 spec files passed, 0 failed.
+- [ ] Authenticated interactive full-screen entry/exit and state-preservation test. Hosted browser lacked the app user's sign-in session; no interactive pass is claimed.
 - [ ] Authenticated end-to-end Designer workflow tested.
 - [ ] Desktop Designer screenshot inspected.
 - [ ] Phone-size Designer screenshot inspected.
 - [ ] Tablet-size Designer screenshot inspected.
 - [ ] Physical-device testing (not performed in the recorded session).
-- [ ] Full Floot source snapshot exported and synchronized to GitHub.
+- [x] Inventoried Floot runtime source paths backed up to GitHub (146/146 paths); latest editor repair included in commit `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`.
 - [ ] Formal residential release created.
 
 ## Status policy
