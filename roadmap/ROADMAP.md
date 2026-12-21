@@ -2,6 +2,24 @@
 
 Status key: **Active** = current focus; **Planned** = approved, not yet started; **Deferred** = explicitly postponed; **Blocked** = cannot proceed until dependency/access is available. A [Floot implementation audit](../documentation/FLOOT_IMPLEMENTATION_STATUS.md) records source-present features with checkmarks and separates implementation from QA. Checkmarks in that audit do not imply release readiness.
 
+## Approved dependency-aware implementation order
+
+Follow this detailed residential-first build order within the milestone roadmap below. Complete each coherent batch with typecheck/regression tests, authenticated workflow QA where available, a changelog update, and a GitHub sync before proceeding.
+
+1. **Core stability and project data architecture.** Stabilize project state, save/open/autosave, account separation, new-project reset, reload restoration, undo/redo, zoom, and numeric validation. Establish data structures early for zones, geometry, objects, material assignments, user-entered pricing and historical price snapshots, production outputs, and revision snapshots.
+2. **Residential geometry and Designer.** Complete shapes, presets, multi-area geometry, exclusions, object behavior, snapping, duplication, shape refinement, measurements, and installed-area calculations. Verify drawing-to-area integration, responsive/touch interactions, themes, zoom, undo/redo, and full-screen editing.
+3. **Roll calculation and production engine.** Replace approximate lane sampling with a physically feasible optimizer using 14.5-ft usable width, 100-ft maximum roll length, per-cut whole-foot rounding plus 2-ft ordered allowance, grain, direction, obstacles, seams, and feasible cut grouping. Distinguish installed area, physical cut length, ordered length/area, waste, and compatible reusable remnants. Implement putting-green/fringe production constraints here, including same-product continuous fringe extension only when physically feasible.
+4. **Materials and pricing foundation.** Build the reusable turf Material Price Library, custom project-only products, project overrides, historical price snapshots, separate supplier costs/customer prices, ancillary material definitions/quantities/pricing, and Rock Installation pricing data structures. The underlying snapshot/data structures are established in step 1; this step builds the user-facing libraries and workflows.
+5. **Installation classification and estimating.** Implement Putting Green + Fringe grouping/pricing defaults, holes/kits, Rock Installation and project-only retaining-wall pricing, installation complexity, paver pricing, project labor amount, and controlled estimate components. Keep geometry/scope separate from pricing inclusion toggles and preserve excluded values.
+6. **Production documents and customer proposal.** Produce separate customer Design/Rendering and operational Production Recommendation PDFs. Complete proposal scope, project total, component inclusion, payment presentation, and informational financing only after terms and assumptions are confirmed.
+7. **Project management and portability.** Add named revision history, visual/numeric comparisons, restore, complete editable backup/import/export, photos, and notes. Preserve immutable revision and historical pricing snapshots.
+8. **Residential acceptance testing and release.** Complete end-to-end regression, desktop/phone/tablet preview QA, authenticated save/open/autosave, full-screen, touch, geometry, production, estimator, proposal, and PDF verification. Only then create `v1.0.0-residential` with exact source commit, Floot checkpoint/version, test evidence, and known limitations.
+9. **General commercial installations** — only after residential release.
+10. **Miniature-golf course designer** — after the commercial foundation.
+11. **Final cross-product performance and regression testing** — validate residential, commercial, and miniature-golf workflows.
+
+**Dependency rule:** establish data structures and price-snapshot support early, but do not complete estimator calculations until geometry and production quantities are reliable. Full user-facing material libraries follow the quantity foundation; PDFs/proposal follow their production and estimate dependencies. Commercial and miniature-golf work remain gated behind the residential release.
+
 ## Phase 1 — Residential foundation stabilization
 **Status: Active — partial implementation in Floot; QA and critical fixes remain**
 
