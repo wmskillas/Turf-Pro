@@ -201,3 +201,12 @@
 - Floot typecheck: clean. Default suite: 4 spec files passed. Explicit hook suite: 2 passed. Total: 6 passed, 0 failed.
 - Floot source version: `1797874297988`. GitHub source commit: `48bfcd896c74dd6fa810fc7162842037add23760`.
 - Interactive draw-to-area/roll integration and obstacle/persistence regression cases remain open; passing helper tests do not close those workflows.
+
+
+## 2026-12-21 — Simplified GitHub development tracking
+
+- Removed the percentage-completion/source-parity dashboard from the active GitHub workflow at the user's request.
+- The changelog is now the single ongoing record for development updates, source-sync notes, relevant commits, test results, and remaining verification.
+- Removed dashboard links from the README and removed the dashboard file; removed the duplicate dashboard copy from Floot's private development folder.
+- Kept application source, product requirements, roadmap, and Phase 1 backlog. These remain scope/reference documents, not percentage-completion trackers.
+- No application behavior or source code was changed in this documentation cleanup.
