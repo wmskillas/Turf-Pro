@@ -1,6 +1,6 @@
 # GitHub ↔ Floot Source Synchronization Dashboard
 
-Last reconciled: 2026-12-18
+Last reconciled: 2026-12-21
 Project: TurfPro Planner
 Floot project ID: 93a32b17-0268-4173-928f-3e721ef49b14
 GitHub repository: https://github.com/wmskillas/Turf-Pro (main)
@@ -11,7 +11,7 @@ GitHub repository: https://github.com/wmskillas/Turf-Pro (main)
 
 **GitHub → Floot application source path coverage: 100% (146 of 146 committed application source files correspond to Floot paths).**
 
-The 146-file source set includes the app pages and styles, shared components and styles, authentication and project endpoints, backend helpers, and all six project spec files. Source files were read from Floot and written as Git blobs while preserving their original paths and contents. The recursive GitHub tree was then checked: no inventoried source paths were missing.
+The 146-file source set includes the app pages and styles, shared components and styles, authentication and project endpoints, backend helpers, and all five project spec files. Source files were read from Floot and written as Git blobs while preserving their original paths and contents. The recursive GitHub tree was then checked: no inventoried source paths were missing.
 
 The seeded component showcase files ending in `.example.tsx` or `.example.module.css` are intentionally excluded from the runtime application-source denominator. Floot's private `static/__dev/` project-control files are tracked separately as documentation, not app source. The Floot dependency inventory is captured in `documentation/FLOOT_DEPENDENCIES.json`; it is not a standalone package manifest.
 
@@ -19,11 +19,12 @@ The seeded component showcase files ending in `.example.tsx` or `.example.module
 
 ## Latest source backup
 
-- Latest application-source commit: `8279745c6b664aa5ab4a4ecffcd323882c413d0d`
+- Latest application-source commit: `403f4a684634cbc2fd9c96c958b7dbc72711f5c8` (full-screen editor repair in `pages/_index.tsx`).
 - Latest dependency-inventory commit: `c85c345bd7ce3d44e734abad395fd72821db0963`
-- Floot project version read: `1797629532360`
+- Floot project version read: `1797874120827`.
 - Floot source SHA-256 values were supplied by the Floot file reader; each file's contents were passed directly to GitHub blob creation, preserving source text.
 - GitHub recursive tree verification: 146/146 inventoried source paths present; no missing paths.
+- Updated `pages/_index.tsx` directly from the current Floot source; Floot SHA-256: `c7cba619b4012114c1ea2f25f377ba03a0b1f09fd5a8096a2c34de360a44176d`.
 
 ## Documentation synchronization
 
