@@ -191,3 +191,13 @@
 - Floot typecheck: clean. Default tests: 3 passed. Explicit hook tests: 2 passed. Total: 5 passed, 0 failed.
 - Authenticated interactive entry/exit and device-specific Designer verification remain open; the hosted browser did not have the app user's sign-in session, so no successful interaction test is claimed.
 - Floot source version: `1797874120827`. GitHub source commit: `403f4a684634cbc2fd9c96c958b7dbc72711f5c8`.
+
+
+## 2026-12-21 — Extracted turf geometry calculations and added regression coverage
+
+- Moved polygon area, turf-union area, turf/exclusion intersection, and installed-area selection into the reusable `helpers/planGeometry.tsx` module.
+- Kept the Designer's existing calculation behavior while making the geometry functions directly testable and reusable.
+- Added `helpers/planGeometry.spec.tsx` coverage for circle area, semicircle area, overlapping turf union without double-counting, true exclusion intersection, whole-yard net area, and an empty custom plan.
+- Floot typecheck: clean. Default suite: 4 spec files passed. Explicit hook suite: 2 passed. Total: 6 passed, 0 failed.
+- Floot source version: `1797874297988`. GitHub source commit: `48bfcd896c74dd6fa810fc7162842037add23760`.
+- Interactive draw-to-area/roll integration and obstacle/persistence regression cases remain open; passing helper tests do not close those workflows.
