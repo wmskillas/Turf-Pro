@@ -71,3 +71,10 @@ At the start of the next TurfPro Planner work session, before implementing new f
 3. Reconfirm the known Phase 1 defects and acceptance checks, including production-exact roll/obstacle planning, full-screen editing, circle/semicircle calculations, authenticated project persistence, and responsive/touch behavior.
 4. Reconcile the current Floot project and GitHub state before making changes. Do not infer completion from source presence.
 5. Record the work batch and verification results in `CHANGELOG.md`.
+## Approved dependency-aware implementation order — 2026-12-21
+
+Use the detailed sequence in `roadmap/ROADMAP.md`: (1) core stability and project data architecture; (2) residential geometry and Designer; (3) physically feasible roll/production engine; (4) materials and pricing foundation; (5) installation classification and controlled estimating; (6) production PDFs and customer proposal; (7) revision history, comparison, and portability; (8) residential acceptance testing and `v1.0.0-residential`; (9) general commercial; (10) miniature golf; and (11) final cross-product performance/regression testing.
+
+Introduce data structures early for zones, product assignments, historical pricing snapshots, production outputs, and revision snapshots. Make production quantities and physical cutting reliable before completing estimator calculations. Build the full user-facing material libraries after the geometry/quantity foundation, then build estimate logic and dependent documents. Putting-green/fringe physical production rules belong with the production engine. Commercial work starts only after the residential release; miniature golf follows the commercial foundation.
+
+For every batch, inspect current Floot and GitHub state, implement one coherent dependency group, run typecheck and relevant regression tests, perform authenticated interactive QA when possible, update `CHANGELOG.md`, sync to GitHub, and record exact test outcomes and unverified behavior. Source presence is not behavioral verification. No hosting configuration or deployment without explicit renewed user authorization.
