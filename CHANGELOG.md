@@ -236,7 +236,6 @@
 - Updated the save endpoint to migrate legacy payloads on save and reject writes that would downgrade data created by a newer schema version. Existing per-user ownership checks remain in place.
 - Added helper regression coverage for legacy migration, v1 round-tripping, missing collection defaults, future-version downgrade protection, and legacy reads.
 - Floot typecheck: clean. Standard tests: 5 spec files passed, 0 failed. Explicit hook tests: 2 spec files passed, 0 failed. Total: 7 passed, 0 failed.
-- Floot project version after implementation: `1798659408495`.
-- Floot checkpoint: `c330ac16-4014-4683-b911-5215259f480e`.
+- Floot project version after implementation: `1798659428042`.
 - Authenticated end-to-end save/open/autosave and real legacy-record migration remain unverified in the interactive app; no database rows were migrated by this code change.
 - This batch establishes data structure and compatibility only; zones, material library, production recommendation, and revision UI/behavior are not implemented yet.
