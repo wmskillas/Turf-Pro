@@ -44,7 +44,10 @@ The app is for design, estimating, and production handoff—not checkout, purcha
 - Object labels/names must remain visible and legible. When one object overlaps another and obscures its label (for example, pool over patio), preserve the hidden object's identity using a label layer, callout, or leader. Selection must clearly communicate the selected object's type. Avoid excessive clutter for small objects.
 - Add an action to duplicate user-created turf areas and yard objects. The copy retains dimensions, shape, rounded/squared style, type, turf/product assignment and applicable settings; it receives a unique identity and sensible offset, is independently selectable/movable, and participates in calculations.
 - Patio should render behind other yard objects but remain selectable/editable. New objects render above the patio. This is visual ordering only; do not mutate calculation geometry or object state to achieve it.
-- Support before/after project photos, captions/dates, and object-specific/general notes as a later project-management enhancement.
+- Support general project notes for job-wide details, customer requests, site conditions, and reminders.
+- Support movable layout-note annotations placed directly on the drawing, with editable text and independent selection/repositioning.
+- Notes are annotations only: keep them in a dedicated collection outside turf/exclusion/visual geometry objects. They must never add to or subtract from turf area, exclusions, roll counts/lengths, seams, waste, materials, or estimate calculations.
+- Save/open/autosave and undo/redo must preserve both general notes and positioned layout notes. Before/after project photos, captions, and dates remain a later project-management enhancement.
 
 ## 4. Yard objects, exclusions, boundaries, and physical geometry
 

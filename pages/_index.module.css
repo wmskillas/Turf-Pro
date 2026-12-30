@@ -52,3 +52,5 @@
   .canvasStatus{min-height:42px;height:auto;gap:8px;}
   .canvasStatus>span:first-child{line-height:1.35;}
 }
+/* Notes are annotations only: visually distinct from turf/features and independently editable without joining the geometry/object collection. */
+.notesInput{display:block;width:100%;min-height:82px;resize:vertical;border:1px solid var(--border);border-radius:7px;background:var(--background);color:var(--foreground);padding:9px;font:400 11px/1.5 var(--font-family-base);box-sizing:border-box}.notesInput:focus{outline:2px solid color-mix(in srgb,var(--primary) 22%,transparent);border-color:var(--primary)}.noteEditorLabel{display:flex;flex-direction:column;gap:7px;color:var(--muted-foreground);font-size:9px;font-weight:600}.removeNote{margin-top:8px;min-height:34px;padding:0 10px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:var(--muted-foreground);font:600 10px var(--font-family-base);cursor:pointer}.removeNote:hover{border-color:var(--destructive);color:var(--destructive)}

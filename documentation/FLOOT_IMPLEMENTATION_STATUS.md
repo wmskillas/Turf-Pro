@@ -7,7 +7,7 @@
 - Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version at this update: `1798659428042`
+- Floot project version at this update: `1798659966298`
 - Latest visible Floot checkpoint before this batch: **Document GitHub commit for new-project reset fix** (2026-12-21 17:38 UTC)
 - GitHub branch: `main`
 - Audit date: 2026-12-30
@@ -22,7 +22,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [x] Account authentication flow integration and sign-in/sign-out UI.
 - [x] Per-account saved-project API workflow, project list loading, save/delete/open, and timed autosave.
 - [x] Version-1 saved-project data envelope with compatibility for legacy flat project records and structured collections reserved for zones, material assignments, price snapshots, production recommendations, and revisions. Authenticated end-to-end persistence/migration QA remains open.
-- [x] Designer canvas with Select, Draw rectangle, Polygon, Circle, Semi-circle, Add, and Measure tools.
+- [x] Designer canvas with Select, Draw rectangle, Polygon, Circle, Semi-circle, Add, Measure, and Note tools.
 - [x] Yard dimension inputs and whole-yard installation mode.
 - [x] Basic object creation for Pool, Garden bed, Rock area, Patio, Fence, and Retaining wall.
 - [x] Basic object selection, dragging, dimension/position editing, and removal.
@@ -35,12 +35,14 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [x] Zoom controls and zoom persistence in saved project data; new-project reset and open-project restoration.
 - [x] Light/dark theme switch component.
 - [x] Basic turf product name/price input and simple material subtotal display.
+- [x] General project notes and movable layout-note annotations with editable text, separate persistence, and undo/redo support. Layout notes are stored outside plan geometry and are not included in turf, exclusion, roll, seam, waste, or material calculations.
 
 ## Implemented only partially / not production-complete
 
 - [ ] Roll optimization is still approximate. The current UI/source explicitly describes lane sampling and conservative envelopes; roll joins are not verified installed seams, and unused 100-ft capacity is not a physical remnant inventory.
 - [ ] Obstacle/run planning is not yet proven production-exact for full-width blockers, partial-width obstacles, edge blockers, grain, and physically feasible multi-cut nesting.
 - [ ] Full-screen behavior, undo/redo, object manipulation, save/open/autosave, and zoom persistence need authenticated interactive regression testing.
+- [ ] Layout-note placement, dragging, text editing/removal, undo/redo, save/open/autosave, and phone/tablet touch behavior need authenticated interactive acceptance testing.
 - [ ] Designer responsiveness and touch gestures need verified desktop, phone, and tablet Designer captures; previous captures landed on the login page.
 - [ ] Circle/semicircle calculations now have automated helper-level regression coverage (circle area, semicircle area, overlapping turf union, exclusion intersection, whole-yard mode, and empty-plan behavior). Interactive drawing-to-installed-area/roll integration still needs authenticated browser verification.
 - [ ] Material UI is a basic single-turf input, not the approved reusable Material Price Library or multi-product pricing system.
@@ -59,7 +61,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [ ] Customer proposal privacy rules and financing-provider boundary.
 - [ ] Separate customer Design PDF and Production Recommendation PDF.
 - [ ] Production-exact 2D cutting diagrams, compatible remnant inventory, and verified seam/grain production plans.
-- [ ] Named revision snapshots, visual/numeric revision comparisons, restore, complete editable backup/import/export, project photos, and notes.
+- [ ] Named revision snapshots, visual/numeric revision comparisons, restore, complete editable backup/import/export, and project photos.
 - [ ] Commercial and miniature-golf project modes.
 
 ## Verification evidence and limitations
@@ -77,6 +79,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [ ] Tablet-size Designer screenshot inspected.
 - [ ] Physical-device testing (not performed in the recorded session).
 - [x] December 30 project-data foundation source and tests synced to GitHub; the runtime source backup now includes 150 of 150 inventoried paths. Latest sync commit: `d6fc1b09e6aca31d0354e6b7bb2c916844e891e2`.
+- [x] December 30 notes implementation: typecheck clean; standard suite 5 spec files passed, 0 failed; explicit hook suite 2 spec files passed, 0 failed. GitHub sync for the notes batch is pending verification.
 - [ ] Formal residential release created.
 
 ## Status policy

@@ -12,7 +12,7 @@ describe("versioned project data compatibility", () => {
 
   it("keeps structured v1 collections when normalizing a saved record", () => {
     const stored = {
-      schemaVersion: 1,
+      schemaVersion: 1 as const,
       state: { projectName: "Back yard" },
       zones: [{ id: "zone-1" }],
       materialAssignments: [{ zoneId: "zone-1", productId: "turf-1" }],
@@ -25,8 +25,8 @@ describe("versioned project data compatibility", () => {
   });
 
   it("fills missing v1 collections safely", () => {
-    expect(projectData.toVersioned({ schemaVersion: 1, state: { zoom: 100 } })).toEqual({
-      schemaVersion: 1, state: { zoom: 100 }, zones: [], materialAssignments: [],
+    expect(projectData.toVersioned({ schemaVersion: 1 as const, state: { zoom: 100 } })).toEqual({
+      schemaVersion: 1 as const, state: { zoom: 100 }, zones: [], materialAssignments: [],
       priceSnapshots: [], productionRecommendations: [], revisions: [],
     });
   });
@@ -38,5 +38,18 @@ describe("versioned project data compatibility", () => {
 
   it("passes through unversioned legacy state when loading", () => {
     expect(projectData.toClientState({ objects: [], direction: "Toward house" })).toEqual({ objects: [], direction: "Toward house" });
+  });
+
+  it("preserves general and movable layout notes as project state, separate from geometry collections", () => {
+    const state = {
+      objects: [{ id: 1, kind: "turf" }],
+      generalNotes: "Customer wants a clean edge along the fence.",
+      layoutNotes: [{ id: 1, x: 240, y: 180, text: "Check irrigation line" }],
+      nextNoteId: 2,
+    };
+    const saved = projectData.toVersioned(state);
+    expect(saved.state).toEqual(state);
+    expect(saved.zones).toEqual([]);
+    expect(projectData.toClientState(saved)).toEqual(state);
   });
 });

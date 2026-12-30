@@ -239,3 +239,15 @@
 - Floot project version after implementation: `1798659428042`.
 - Authenticated end-to-end save/open/autosave and real legacy-record migration remain unverified in the interactive app; no database rows were migrated by this code change.
 - This batch establishes data structure and compatibility only; zones, material library, production recommendation, and revision UI/behavior are not implemented yet.
+
+
+## 2026-12-30 — General project notes and movable layout annotations
+
+- Added a General Project Notes field for overall job details, customer requests, site conditions, and reminders.
+- Added a Note canvas tool: click the drawing to place a sticky-note annotation, drag it to reposition, edit its text in the inspector, and remove it when no longer needed.
+- Kept layout annotations in a dedicated `layoutNotes` collection, separate from turf/exclusion/visual plan objects. They are deliberately excluded from geometry, installed-area, roll-layout, seam, waste, and material calculations.
+- Added project save/open/autosave persistence for general notes, layout notes, and the next note identifier. Included notes in the Designer undo/redo snapshots and reset behavior for new projects.
+- Added regression coverage that confirms both note types survive the versioned project-data adapter without entering structured geometry collections.
+- Floot typecheck: clean. Standard tests: 5 spec files passed, 0 failed. Explicit hook tests: 2 spec files passed, 0 failed.
+- Authenticated interactive placement/drag/edit/save-open and mobile touch acceptance remain to be verified in the live Designer; source and unit-test results do not claim those browser workflows passed.
+- GitHub sync: pending verification for this batch.
