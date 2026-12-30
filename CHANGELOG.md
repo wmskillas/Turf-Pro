@@ -226,3 +226,17 @@
 - Establish zone, geometry, product-assignment, historical-price-snapshot, production-output, and revision-snapshot data structures early. Require reliable geometry and production quantities before completing estimator calculations; build full user-facing material libraries after the quantity foundation.
 - Keep putting-green/fringe physical production rules with the production engine; complete proposal/PDF workflows after their production and estimate dependencies. Preserve residential release gating before commercial and miniature-golf work.
 - Updated `roadmap/ROADMAP.md` and `documentation/DEVELOPMENT_WORKFLOW.md` to make this the active build-order reference. Documentation/planning only: no application code, Floot state, checkpoint, or tests changed or run.
+
+
+## 2026-12-30 — Versioned project-data foundation
+
+- Added a version-1 project-data envelope with dedicated collections for installation zones, material assignments, historical price snapshots, production recommendations, and revision snapshots.
+- Added a compatibility adapter that keeps legacy flat project fields readable and preserves them inside the versioned `state` payload when an existing project is next saved.
+- Updated the authenticated project-list endpoint to expose the legacy Designer state shape to the current UI while reading versioned records.
+- Updated the save endpoint to migrate legacy payloads on save and reject writes that would downgrade data created by a newer schema version. Existing per-user ownership checks remain in place.
+- Added helper regression coverage for legacy migration, v1 round-tripping, missing collection defaults, future-version downgrade protection, and legacy reads.
+- Floot typecheck: clean. Standard tests: 5 spec files passed, 0 failed. Explicit hook tests: 2 spec files passed, 0 failed. Total: 7 passed, 0 failed.
+- Floot project version after implementation: `1798659408495`.
+- Floot checkpoint: `c330ac16-4014-4683-b911-5215259f480e`.
+- Authenticated end-to-end save/open/autosave and real legacy-record migration remain unverified in the interactive app; no database rows were migrated by this code change.
+- This batch establishes data structure and compatibility only; zones, material library, production recommendation, and revision UI/behavior are not implemented yet.
