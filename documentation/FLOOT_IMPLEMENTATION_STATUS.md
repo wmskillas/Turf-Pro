@@ -7,7 +7,7 @@
 - Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version at this update: `1798659408495`
+- Floot project version at this update: `1798659428042`
 - Latest visible Floot checkpoint before this batch: **Document GitHub commit for new-project reset fix** (2026-12-21 17:38 UTC)
 - GitHub branch: `main`
 - Audit date: 2026-12-30
@@ -76,7 +76,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [ ] Phone-size Designer screenshot inspected.
 - [ ] Tablet-size Designer screenshot inspected.
 - [ ] Physical-device testing (not performed in the recorded session).
-- [ ] December 30 project-data foundation source and tests synced to GitHub in commit pending verification; previous inventoried Floot runtime source backup (148/148 paths) remains recorded at commit `48bfcd896c74dd6fa810fc7162842037add23760`.
+- [x] December 30 project-data foundation source and tests synced to GitHub; the runtime source backup now includes 150 of 150 inventoried paths. Latest sync commit: `d6fc1b09e6aca31d0354e6b7bb2c916844e891e2`.
 - [ ] Formal residential release created.
 
 ## Status policy
