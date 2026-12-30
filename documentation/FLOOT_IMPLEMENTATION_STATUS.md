@@ -1,4 +1,4 @@
-# Floot Implementation Status — 2026-12-18
+# Floot Implementation Status — 2026-12-30
 
 **Purpose:** Record what is present in the live Floot project source, what remains incomplete, and what still needs behavioral QA. This file is an implementation snapshot, not a release certification.
 
@@ -7,10 +7,10 @@
 - Floot project: **TurfPro Planner**
 - Project ID: `93a32b17-0268-4173-928f-3e721ef49b14`
 - Main page: `pages/_index.tsx`
-- Floot project version at this update: `1797874297988`
-- Latest visible Floot checkpoint: **Stabilized roll ordering and canvas editing** (2026-12-17 16:13 UTC)
+- Floot project version at this update: `1798659408495`
+- Latest visible Floot checkpoint before this batch: **Document GitHub commit for new-project reset fix** (2026-12-21 17:38 UTC)
 - GitHub branch: `main`
-- Audit date: 2026-12-21
+- Audit date: 2026-12-30
 
 A current Floot source inventory and the main Designer page were inspected. The inventoried runtime source set is backed up in GitHub: 148 of 148 source paths are present. The current geometry helper, tests, and Designer integration are included in commit `48bfcd896c74dd6fa810fc7162842037add23760`. This is a source backup, not an independently deployable build or published/released app.
 
@@ -21,6 +21,7 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [x] Main application shell with the three primary sections: Designer, Materials, and Estimate.
 - [x] Account authentication flow integration and sign-in/sign-out UI.
 - [x] Per-account saved-project API workflow, project list loading, save/delete/open, and timed autosave.
+- [x] Version-1 saved-project data envelope with compatibility for legacy flat project records and structured collections reserved for zones, material assignments, price snapshots, production recommendations, and revisions. Authenticated end-to-end persistence/migration QA remains open.
 - [x] Designer canvas with Select, Draw rectangle, Polygon, Circle, Semi-circle, Add, and Measure tools.
 - [x] Yard dimension inputs and whole-yard installation mode.
 - [x] Basic object creation for Pool, Garden bed, Rock area, Patio, Fence, and Retaining wall.
@@ -67,13 +68,15 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - [x] December 21 default test suite: 4 spec files passed, 0 failed, including new planGeometry regression coverage.
 - [x] December 21 explicit hook tests: 2 spec files passed, 0 failed.
 - [x] Six spec files total passed, 0 failed.
+- [x] December 30 typecheck clean after versioned project-data foundation.
+- [x] December 30 standard tests: 5 spec files passed, 0 failed; explicit hook tests: 2 passed, 0 failed (7 total).
 - [ ] Authenticated interactive full-screen entry/exit and state-preservation test. Hosted browser lacked the app user's sign-in session; no interactive pass is claimed.
 - [ ] Authenticated end-to-end Designer workflow tested.
 - [ ] Desktop Designer screenshot inspected.
 - [ ] Phone-size Designer screenshot inspected.
 - [ ] Tablet-size Designer screenshot inspected.
 - [ ] Physical-device testing (not performed in the recorded session).
-- [x] Inventoried Floot runtime source paths backed up to GitHub (148/148 paths); latest geometry helper, regression tests, and Designer integration included in commit `48bfcd896c74dd6fa810fc7162842037add23760`.
+- [ ] December 30 project-data foundation source and tests synced to GitHub in commit pending verification; previous inventoried Floot runtime source backup (148/148 paths) remains recorded at commit `48bfcd896c74dd6fa810fc7162842037add23760`.
 - [ ] Formal residential release created.
 
 ## Status policy
@@ -82,3 +85,4 @@ The following have corresponding code in the inspected Floot project. A checkmar
 - Keep implementation and QA separate: code presence does not close a regression or acceptance test.
 - Keep planned features unchecked until they are actually implemented and inspected in Floot.
 - After each implementation batch, update this file, the Phase 1 backlog/roadmap, the changelog, and the source-sync record. Record the Floot version/checkpoint and Git SHA.
+   88
